@@ -1,0 +1,25 @@
+[
+  {
+    "outlet": "Example News",
+    "url": "https://example.com",
+    "timestamp": "2026-08-25T14:23:27.207413",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "Example Domain",
+        "status": "found"
+      },
+      {
+        "selector": ".article-count",
+        "description": "Number of articles",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null
+  }
+]

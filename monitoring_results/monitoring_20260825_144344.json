@@ -1,0 +1,122 @@
+[
+  {
+    "outlet": "조선일보",
+    "url": "https://www.chosun.com",
+    "timestamp": "2026-08-25T14:42:33.274758",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\조선일보_20260825_144243.png"
+  },
+  {
+    "outlet": "중앙일보",
+    "url": "https://www.joongang.co.kr",
+    "timestamp": "2026-08-25T14:42:47.397044",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\중앙일보_20260825_144258.png"
+  },
+  {
+    "outlet": "동아일보",
+    "url": "https://www.donga.com",
+    "timestamp": "2026-08-25T14:43:02.721838",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "동아일보",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\동아일보_20260825_144313.png"
+  },
+  {
+    "outlet": "한국일보",
+    "url": "https://www.hankookilbo.com",
+    "timestamp": "2026-08-25T14:43:16.787107",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "한국일보",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\한국일보_20260825_144326.png"
+  },
+  {
+    "outlet": "한국경제",
+    "url": "https://www.hankyung.com",
+    "timestamp": "2026-08-25T14:43:30.028652",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "성공을 부르는 습관",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\한국경제_20260825_144340.png"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "outlet": "조선일보",
+    "url": "https://www.chosun.com",
+    "timestamp": "2026-08-27T18:13:52.787586",
+    "main": {
+      "snapshot_path": "snapshots\\조선일보_main_20260827_181400.png",
+      "outlet": "조선일보",
+      "page_type": "main",
+      "url": "https://www.chosun.com",
+      "timestamp": "2026-08-27T18:14:01.757582",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\조선일보_main_20260827_173437.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\조선일보_article_20260827_181410.png",
+      "outlet": "조선일보",
+      "page_type": "article",
+      "url": "https://www.chosun.com/special/2026/07/26/SPHAIA5OABALXB3N362KLZH6UM/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+      "timestamp": "2026-08-27T18:14:11.822970",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\조선일보_article_20260827_173448.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "라떼 한잔 값으로 구독료 10배 넘는 혜택 누리세요",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "중앙일보",
+    "url": "https://www.joongang.co.kr",
+    "timestamp": "2026-08-27T18:14:14.130717",
+    "main": {
+      "snapshot_path": "snapshots\\중앙일보_main_20260827_181420.png",
+      "outlet": "중앙일보",
+      "page_type": "main",
+      "url": "https://www.joongang.co.kr",
+      "timestamp": "2026-08-27T18:14:21.919151",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\중앙일보_main_20260827_173458.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\중앙일보_article_20260827_181432.png",
+      "outlet": "중앙일보",
+      "page_type": "article",
+      "url": "https://www.joongang.co.kr/article/25456657",
+      "timestamp": "2026-08-27T18:14:33.090874",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\중앙일보_article_20260827_173510.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "네팔 수력발전소 덮친 홍수…정연인 두산에너빌 대표, 긴급출국",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "동아일보",
+    "url": "https://www.donga.com",
+    "timestamp": "2026-08-27T18:14:35.361839",
+    "main": {
+      "snapshot_path": "snapshots\\동아일보_main_20260827_181443.png",
+      "outlet": "동아일보",
+      "page_type": "main",
+      "url": "https://www.donga.com",
+      "timestamp": "2026-08-27T18:14:44.745418",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\동아일보_main_20260827_173521.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "동아일보",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\동아일보_article_20260827_181453.png",
+      "outlet": "동아일보",
+      "page_type": "article",
+      "url": "https://www.donga.com/news/Society/article/all/20260827/134556436/1",
+      "timestamp": "2026-08-27T18:14:54.965467",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\동아일보_article_20260827_173532.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "[단독]엄홍길 “히말라야 곳곳 빙하 녹는게 보여…한번 둑 터지면 재앙”",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "한국일보",
+    "url": "https://www.hankookilbo.com",
+    "timestamp": "2026-08-27T18:14:57.222256",
+    "main": {
+      "snapshot_path": "snapshots\\한국일보_main_20260827_181503.png",
+      "outlet": "한국일보",
+      "page_type": "main",
+      "url": "https://www.hankookilbo.com",
+      "timestamp": "2026-08-27T18:15:04.753707",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국일보_main_20260827_173541.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "한국일보",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\한국일보_article_20260827_181513.png",
+      "outlet": "한국일보",
+      "page_type": "article",
+      "url": "https://www.hankookilbo.com/news/article/A2026082716400003867?dtypecode=pancode_main",
+      "timestamp": "2026-08-27T18:15:15.435183",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국일보_article_20260827_173551.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "네팔·티베트 1,300명 실종 대참사…남동발전 한국인 9명 연락두절",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "한국경제",
+    "url": "https://www.hankyung.com",
+    "timestamp": "2026-08-27T18:15:18.222922",
+    "main": {
+      "snapshot_path": "snapshots\\한국경제_main_20260827_181524.png",
+      "outlet": "한국경제",
+      "page_type": "main",
+      "url": "https://www.hankyung.com",
+      "timestamp": "2026-08-27T18:15:25.217471",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국경제_main_20260827_173603.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "성공을 부르는 습관",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\한국경제_article_20260827_181536.png",
+      "outlet": "한국경제",
+      "page_type": "article",
+      "url": "https://www.hankyung.com/article/2026082776691",
+      "timestamp": "2026-08-27T18:15:36.624283",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국경제_article_20260827_173615.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "집코노미",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  }
+]

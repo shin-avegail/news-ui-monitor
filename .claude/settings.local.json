@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir *)",
+      "Bash(python *)",
+      "Bash(rtk pip *)",
+      "Bash(rtk ls *)",
+      "Bash(rtk grep *)",
+      "Bash(rtk find *)",
+      "Bash(tee output.log)",
+      "Bash(tee test_output.log)",
+      "Bash(set USE_MOCK_GEMINI=true)",
+      "Bash(USE_MOCK_GEMINI=true python *)",
+      "Bash(pkill *)",
+      "Bash(USE_MOCK_GEMINI=true timeout 30 python tracker.py)",
+      "WebSearch",
+      "WebFetch(domain:www.chosun.com)",
+      "Bash(set *)",
+      "Bash(rtk read *)",
+      "Bash(powershell -Command \"Get-Content D:\\\\news_ui_monitor\\\\.env\")",
+      "Bash(tasklist *)",
+      "Bash(CronList *)",
+      "Bash(start *)",
+      "Bash(rtk git *)",
+      "Bash(git init *)"
+    ]
+  }
+}

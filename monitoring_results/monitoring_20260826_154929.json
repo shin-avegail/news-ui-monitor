@@ -1,0 +1,139 @@
+[
+  {
+    "outlet": "조선일보",
+    "url": "https://www.chosun.com",
+    "timestamp": "2026-08-26T14:57:50.240440",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\조선일보_20260826_145758.png",
+    "gemini_analysis": "Gemini 분석 중 오류 발생: Timeout of 600.0s exceeded, last exception: 503 failed to connect to all addresses; last error: UNKNOWN: ipv6:%5B2001:4860:4843:400::%5D:443: tcp handshaker shutdown",
+    "no_change_detected": false,
+    "previous_snapshot": "snapshots\\조선일보_20260826_143326.png"
+  },
+  {
+    "outlet": "중앙일보",
+    "url": "https://www.joongang.co.kr",
+    "timestamp": "2026-08-26T15:08:29.397673",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": null,
+        "status": "error",
+        "error": "Page.query_selector: Execution context was destroyed, most likely because of a navigation"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "error",
+        "error": "Page.query_selector: Execution context was destroyed, most likely because of a navigation"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\중앙일보_20260826_150906.png",
+    "gemini_analysis": "Gemini 분석 중 오류 발생: Timeout of 600.0s exceeded, last exception: 503 failed to connect to all addresses; last error: UNKNOWN: ipv4:172.217.112.4:443: socket is null",
+    "no_change_detected": false,
+    "previous_snapshot": "snapshots\\중앙일보_20260826_143341.png"
+  },
+  {
+    "outlet": "동아일보",
+    "url": "https://www.donga.com",
+    "timestamp": "2026-08-26T15:19:04.500131",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "동아일보",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\동아일보_20260826_151911.png",
+    "gemini_analysis": "Gemini 분석 중 오류 발생: Timeout of 600.0s exceeded, last exception: 503 failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B2001:4860:4840:400::%5D:443: ConnectEx: Network is unreachable (A socket operation was attempted to an unreachable network.\r\n -- 10051)",
+    "no_change_detected": false,
+    "previous_snapshot": "snapshots\\동아일보_20260826_143353.png"
+  },
+  {
+    "outlet": "한국일보",
+    "url": "https://www.hankookilbo.com",
+    "timestamp": "2026-08-26T15:29:12.643412",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "한국일보",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\한국일보_20260826_152918.png",
+    "gemini_analysis": "Gemini 분석 중 오류 발생: Timeout of 600.0s exceeded, last exception: 503 failed to connect to all addresses; last error: UNKNOWN: ipv4:172.217.115.4:443: Ssl handshake failed (TSI_PROTOCOL_FAILURE): SSL_ERROR_SSL: error:1000007d:SSL routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED: self signed certificate in certificate chain",
+    "no_change_detected": false,
+    "previous_snapshot": "snapshots\\한국일보_20260826_143404.png"
+  },
+  {
+    "outlet": "한국경제",
+    "url": "https://www.hankyung.com",
+    "timestamp": "2026-08-26T15:39:21.598124",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "성공을 부르는 습관",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\한국경제_20260826_153929.png",
+    "gemini_analysis": "Gemini 분석 중 오류 발생: Timeout of 600.0s exceeded, last exception: 503 failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B2001:4860:4841:400::%5D:443: ConnectEx: Network is unreachable (A socket operation was attempted to an unreachable network.\r\n -- 10051)",
+    "no_change_detected": false,
+    "previous_snapshot": "snapshots\\한국경제_20260826_143415.png"
+  }
+]

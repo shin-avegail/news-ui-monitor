@@ -1,0 +1,137 @@
+[
+  {
+    "outlet": "조선일보",
+    "url": "https://www.chosun.com",
+    "timestamp": "2026-08-26T15:16:32.160974",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\조선일보_20260826_151640.png",
+    "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+    "no_change_detected": true,
+    "previous_snapshot": "snapshots\\조선일보_20260826_151402.png"
+  },
+  {
+    "outlet": "중앙일보",
+    "url": "https://www.joongang.co.kr",
+    "timestamp": "2026-08-26T15:16:45.138651",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\중앙일보_20260826_151653.png",
+    "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+    "no_change_detected": true,
+    "previous_snapshot": "snapshots\\중앙일보_20260826_151416.png"
+  },
+  {
+    "outlet": "동아일보",
+    "url": "https://www.donga.com",
+    "timestamp": "2026-08-26T15:16:59.885323",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "동아일보",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\동아일보_20260826_151707.png",
+    "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+    "no_change_detected": true,
+    "previous_snapshot": "snapshots\\동아일보_20260826_151429.png"
+  },
+  {
+    "outlet": "한국일보",
+    "url": "https://www.hankookilbo.com",
+    "timestamp": "2026-08-26T15:17:12.734939",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "한국일보",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\한국일보_20260826_151719.png",
+    "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+    "no_change_detected": true,
+    "previous_snapshot": "snapshots\\한국일보_20260826_151440.png"
+  },
+  {
+    "outlet": "한국경제",
+    "url": "https://www.hankyung.com",
+    "timestamp": "2026-08-26T15:17:23.814140",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "성공을 부르는 습관",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\한국경제_20260826_151731.png",
+    "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+    "no_change_detected": true,
+    "previous_snapshot": "snapshots\\한국경제_20260826_151451.png"
+  }
+]

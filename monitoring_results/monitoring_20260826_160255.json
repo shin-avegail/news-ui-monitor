@@ -1,0 +1,139 @@
+[
+  {
+    "outlet": "조선일보",
+    "url": "https://www.chosun.com",
+    "timestamp": "2026-08-26T15:12:11.852042",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\조선일보_20260826_151220.png",
+    "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+    "no_change_detected": true,
+    "previous_snapshot": "snapshots\\조선일보_20260826_143326.png"
+  },
+  {
+    "outlet": "중앙일보",
+    "url": "https://www.joongang.co.kr",
+    "timestamp": "2026-08-26T15:22:22.773539",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": null,
+        "status": "error",
+        "error": "Page.query_selector: Execution context was destroyed, most likely because of a navigation"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "error",
+        "error": "Page.query_selector: Execution context was destroyed, most likely because of a navigation"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\중앙일보_20260826_152229.png",
+    "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+    "no_change_detected": true,
+    "previous_snapshot": "snapshots\\중앙일보_20260826_143341.png"
+  },
+  {
+    "outlet": "동아일보",
+    "url": "https://www.donga.com",
+    "timestamp": "2026-08-26T15:32:31.345930",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "동아일보",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\동아일보_20260826_153238.png",
+    "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+    "no_change_detected": true,
+    "previous_snapshot": "snapshots\\동아일보_20260826_143353.png"
+  },
+  {
+    "outlet": "한국일보",
+    "url": "https://www.hankookilbo.com",
+    "timestamp": "2026-08-26T15:42:40.545829",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "한국일보",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\한국일보_20260826_154246.png",
+    "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+    "no_change_detected": true,
+    "previous_snapshot": "snapshots\\한국일보_20260826_143404.png"
+  },
+  {
+    "outlet": "한국경제",
+    "url": "https://www.hankyung.com",
+    "timestamp": "2026-08-26T15:52:47.537392",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": "성공을 부르는 습관",
+        "status": "found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\한국경제_20260826_155254.png",
+    "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+    "no_change_detected": true,
+    "previous_snapshot": "snapshots\\한국경제_20260826_143415.png"
+  }
+]

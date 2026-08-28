@@ -1,0 +1,94 @@
+{
+  "outlets": [
+    {
+      "name": "조선일보",
+      "url": "https://www.chosun.com",
+      "check_elements": [
+        {
+          "selector": "h1",
+          "attribute": "text_content",
+          "description": "Main headline"
+        },
+        {
+          "selector": ".article-list",
+          "attribute": "text_content",
+          "description": "Article list count"
+        }
+      ],
+      "article_selector": "h1 a",
+      "schedule": "0 */6 * * *"
+    },
+    {
+      "name": "중앙일보",
+      "url": "https://www.joongang.co.kr",
+      "check_elements": [
+        {
+          "selector": "h1",
+          "attribute": "text_content",
+          "description": "Main headline"
+        },
+        {
+          "selector": ".article-list",
+          "attribute": "text_content",
+          "description": "Article list count"
+        }
+      ],
+      "article_selector": "h1 a",
+      "schedule": "0 */6 * * *"
+    },
+    {
+      "name": "동아일보",
+      "url": "https://www.donga.com",
+      "check_elements": [
+        {
+          "selector": "h1",
+          "attribute": "text_content",
+          "description": "Main headline"
+        },
+        {
+          "selector": ".article-list",
+          "attribute": "text_content",
+          "description": "Article list count"
+        }
+      ],
+      "article_selector": "h1 a",
+      "schedule": "0 */6 * * *"
+    },
+    {
+      "name": "한국일보",
+      "url": "https://www.hankookilbo.com",
+      "check_elements": [
+        {
+          "selector": "h1",
+          "attribute": "text_content",
+          "description": "Main headline"
+        },
+        {
+          "selector": ".article-list",
+          "attribute": "text_content",
+          "description": "Article list count"
+        }
+      ],
+      "article_selector": "h1 a",
+      "schedule": "0 */6 * * *"
+    },
+    {
+      "name": "한국경제",
+      "url": "https://www.hankyung.com",
+      "check_elements": [
+        {
+          "selector": "h1",
+          "attribute": "text_content",
+          "description": "Main headline"
+        },
+        {
+          "selector": ".article-list",
+          "attribute": "text_content",
+          "description": "Article list count"
+        }
+      ],
+      "article_selector": "h1 a",
+      "schedule": "0 */6 * * *"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>언론사 UI/UX 모니터링 대시보드</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 p-6">
+    <div class="max-w-4xl mx-auto">
+        <h1 class="text-3xl font-bold text-center mb-6">언론사 UI/UX 모니터링 대시보드</h1>
+        <p class="text-center text-gray-500 mb-8">마지막 업데이트: 2026-08-28 08:52:18</p>
+        <div class="mb-6">
+            <label for="date-select" class="block text-sm font-medium text-gray-700 mb-2">날짜별 기록 보기:</label>
+            <select id="date-select" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <option value="latest">최신 기록 (오늘)
+                <option value="2026-08-28">2026-08-28 08:52:18</option>
+                <option value="2026-08-27">2026-08-27 18:23:05</option>
+            </select>
+        </div>
+        <div id="dashboard-content" class="grid gap-6">
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="p-4">
+                    <h2 class="text-xl font-semibold mb-4">조선일보</h2>
+                    <p class="text-sm text-gray-600 mb-4">https://www.chosun.com</p>
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium mb-2">메인 페이지</h3>
+                        <div class="flex gap-4">
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">어제 화면</p>
+                            <img src="snapshots/조선일보_main_20260827_182125.png" alt="Previous snapshot" class="w-full h-auto rounded border">
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">오늘 화면</p>
+                            <img src="snapshots\조선일보_main_20260828_084822.png" alt="Current snapshot" class="w-full h-auto rounded border">
+                        </div>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">특이 UI/신규 서비스 변경 사항 없음</p>
+                    </div>
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium mb-2">기사 페이지</h3>
+                        <div class="flex gap-4">
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">어제 화면</p>
+                            <img src="snapshots/조선일보_article_20260827_182136.png" alt="Previous snapshot" class="w-full h-auto rounded border">
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">오늘 화면</p>
+                            <img src="snapshots\조선일보_article_20260828_084838.png" alt="Current snapshot" class="w-full h-auto rounded border">
+                        </div>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">특이 UI/신규 서비스 변경 사항 없음</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="p-4">
+                    <h2 class="text-xl font-semibold mb-4">중앙일보</h2>
+                    <p class="text-sm text-gray-600 mb-4">https://www.joongang.co.kr</p>
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium mb-2">기사 페이지</h3>
+                        <div class="flex gap-4">
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">어제 화면</p>
+                            <img src="snapshots/중앙일보_article_20260827_182157.png" alt="Previous snapshot" class="w-full h-auto rounded border">
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">오늘 화면</p>
+                            <img src="snapshots\중앙일보_article_20260828_085020.png" alt="Current snapshot" class="w-full h-auto rounded border">
+                        </div>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">특이 UI/신규 서비스 변경 사항 없음</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="p-4">
+                    <h2 class="text-xl font-semibold mb-4">동아일보</h2>
+                    <p class="text-sm text-gray-600 mb-4">https://www.donga.com</p>
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium mb-2">메인 페이지</h3>
+                        <div class="flex gap-4">
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">어제 화면</p>
+                            <img src="snapshots/동아일보_main_20260827_182207.png" alt="Previous snapshot" class="w-full h-auto rounded border">
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">오늘 화면</p>
+                            <img src="snapshots\동아일보_main_20260828_085049.png" alt="Current snapshot" class="w-full h-auto rounded border">
+                        </div>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">특이 UI/신규 서비스 변경 사항 없음</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="p-4">
+                    <h2 class="text-xl font-semibold mb-4">한국일보</h2>
+                    <p class="text-sm text-gray-600 mb-4">https://www.hankookilbo.com</p>
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium mb-2">메인 페이지</h3>
+                        <div class="flex gap-4">
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">어제 화면</p>
+                            <img src="snapshots/한국일보_main_20260827_182226.png" alt="Previous snapshot" class="w-full h-auto rounded border">
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">오늘 화면</p>
+                            <img src="snapshots\한국일보_main_20260828_085134.png" alt="Current snapshot" class="w-full h-auto rounded border">
+                        </div>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">특이 UI/신규 서비스 변경 사항 없음</p>
+                    </div>
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium mb-2">기사 페이지</h3>
+                        <div class="flex gap-4">
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">어제 화면</p>
+                            <img src="snapshots/한국일보_article_20260827_182236.png" alt="Previous snapshot" class="w-full h-auto rounded border">
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">오늘 화면</p>
+                            <img src="snapshots\한국일보_article_20260828_085144.png" alt="Current snapshot" class="w-full h-auto rounded border">
+                        </div>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">특이 UI/신규 서비스 변경 사항 없음</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="p-4">
+                    <h2 class="text-xl font-semibold mb-4">한국경제</h2>
+                    <p class="text-sm text-gray-600 mb-4">https://www.hankyung.com</p>
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium mb-2">메인 페이지</h3>
+                        <div class="flex gap-4">
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">어제 화면</p>
+                            <img src="snapshots/한국경제_main_20260827_182249.png" alt="Previous snapshot" class="w-full h-auto rounded border">
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">오늘 화면</p>
+                            <img src="snapshots\한국경제_main_20260828_085155.png" alt="Current snapshot" class="w-full h-auto rounded border">
+                        </div>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">특이 UI/신규 서비스 변경 사항 없음</p>
+                    </div>
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium mb-2">기사 페이지</h3>
+                        <div class="flex gap-4">
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">어제 화면</p>
+                            <img src="snapshots/한국경제_article_20260827_182301.png" alt="Previous snapshot" class="w-full h-auto rounded border">
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-sm text-gray-500 mb-1">오늘 화면</p>
+                            <img src="snapshots\한국경제_article_20260828_085212.png" alt="Current snapshot" class="w-full h-auto rounded border">
+                        </div>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-700">특이 UI/신규 서비스 변경 사항 없음</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            document.getElementById('date-select').addEventListener('change', function() {
+                // In a full implementation, this would load historical data via AJAX
+                // For now, we'll just show today's data as all data is embedded
+                alert('날짜별 기록 보기는 향후 구현 예정입니다. 현재는 최신 기록만 표시됩니다.');
+            });
+        </script>
+    </div>
+</body>
+</html>

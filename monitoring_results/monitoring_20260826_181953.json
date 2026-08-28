@@ -1,0 +1,273 @@
+[
+  {
+    "outlet": "조선일보",
+    "url": "https://www.chosun.com",
+    "timestamp": "2026-08-26T16:58:27.670060",
+    "main": {
+      "snapshot_path": "snapshots\\조선일보_main_20260826_165836.png",
+      "outlet": "조선일보",
+      "page_type": "main",
+      "url": "https://www.chosun.com",
+      "timestamp": "2026-08-26T16:58:37.779529",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\조선일보_main_20260826_165501.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "skipped": true,
+      "reason": "Could not extract article URL"
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "중앙일보",
+    "url": "https://www.joongang.co.kr",
+    "timestamp": "2026-08-26T17:08:36.260889",
+    "main": {
+      "snapshot_path": "snapshots\\중앙일보_main_20260826_170844.png",
+      "outlet": "중앙일보",
+      "page_type": "main",
+      "url": "https://www.joongang.co.kr",
+      "timestamp": "2026-08-26T17:08:46.279773",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\중앙일보_main_20260826_165516.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": null,
+          "status": "error",
+          "error": "Page.query_selector: Execution context was destroyed, most likely because of a navigation"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "error",
+          "error": "Page.query_selector: Execution context was destroyed, most likely because of a navigation"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\중앙일보_article_20260826_171851.png",
+      "outlet": "중앙일보",
+      "page_type": "article",
+      "url": "https://www.joongang.co.kr#container",
+      "timestamp": "2026-08-26T17:18:52.401768",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\중앙일보_article_20260826_165526.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": null,
+          "status": "error",
+          "error": "Page.query_selector: Execution context was destroyed, most likely because of a navigation"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "error",
+          "error": "Page.query_selector: Execution context was destroyed, most likely because of a navigation"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "동아일보",
+    "url": "https://www.donga.com",
+    "timestamp": "2026-08-26T17:28:56.048342",
+    "main": {
+      "snapshot_path": "snapshots\\동아일보_main_20260826_172904.png",
+      "outlet": "동아일보",
+      "page_type": "main",
+      "url": "https://www.donga.com",
+      "timestamp": "2026-08-26T17:29:05.784036",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\동아일보_main_20260826_165539.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "동아일보",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\동아일보_article_20260826_173917.png",
+      "outlet": "동아일보",
+      "page_type": "article",
+      "url": "https://www.donga.com#contents",
+      "timestamp": "2026-08-26T17:39:19.155430",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\동아일보_article_20260826_165549.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "동아일보",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "한국일보",
+    "url": "https://www.hankookilbo.com",
+    "timestamp": "2026-08-26T17:49:23.133589",
+    "main": {
+      "snapshot_path": "snapshots\\한국일보_main_20260826_174930.png",
+      "outlet": "한국일보",
+      "page_type": "main",
+      "url": "https://www.hankookilbo.com",
+      "timestamp": "2026-08-26T17:49:31.769199",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국일보_main_20260826_165600.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "한국일보",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "skipped": true,
+      "reason": "Could not extract article URL"
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "한국경제",
+    "url": "https://www.hankyung.com",
+    "timestamp": "2026-08-26T17:59:29.908831",
+    "main": {
+      "snapshot_path": "snapshots\\한국경제_main_20260826_175938.png",
+      "outlet": "한국경제",
+      "page_type": "main",
+      "url": "https://www.hankyung.com",
+      "timestamp": "2026-08-26T17:59:39.135153",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국경제_main_20260826_165614.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "성공을 부르는 습관",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\한국경제_article_20260826_180951.png",
+      "outlet": "한국경제",
+      "page_type": "article",
+      "url": "https://www.hankyung.com#contents",
+      "timestamp": "2026-08-26T18:09:52.821325",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국경제_article_20260826_165626.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "성공을 부르는 습관",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "outlet": "조선일보",
+    "url": "https://www.chosun.com",
+    "timestamp": "2026-08-27T15:37:02.238972",
+    "main": {
+      "snapshot_path": "snapshots\\조선일보_main_20260827_153709.png",
+      "outlet": "조선일보",
+      "page_type": "main",
+      "url": "https://www.chosun.com",
+      "timestamp": "2026-08-27T15:37:11.200748",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\조선일보_main_20260827_152424.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\조선일보_article_20260827_153720.png",
+      "outlet": "조선일보",
+      "page_type": "article",
+      "url": "https://www.chosun.com/special/2026/07/26/SPHAIA5OABALXB3N362KLZH6UM/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+      "timestamp": "2026-08-27T15:37:21.222964",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\조선일보_article_20260827_152435.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "라떼 한잔 값으로 구독료 10배 넘는 혜택 누리세요",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "중앙일보",
+    "url": "https://www.joongang.co.kr",
+    "timestamp": "2026-08-27T15:37:23.484657",
+    "main": {
+      "snapshot_path": "snapshots\\중앙일보_main_20260827_153730.png",
+      "outlet": "중앙일보",
+      "page_type": "main",
+      "url": "https://www.joongang.co.kr",
+      "timestamp": "2026-08-27T15:37:31.374891",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\중앙일보_main_20260827_152445.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\중앙일보_article_20260827_153741.png",
+      "outlet": "중앙일보",
+      "page_type": "article",
+      "url": "https://www.joongang.co.kr/article/25456718",
+      "timestamp": "2026-08-27T15:37:42.308701",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\중앙일보_article_20260827_152457.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "‘하후상박’ 기초연금 개편 브리핑 돌연 취소…백지화 가능성도",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "동아일보",
+    "url": "https://www.donga.com",
+    "timestamp": "2026-08-27T15:37:44.573878",
+    "main": {
+      "snapshot_path": "snapshots\\동아일보_main_20260827_153754.png",
+      "outlet": "동아일보",
+      "page_type": "main",
+      "url": "https://www.donga.com",
+      "timestamp": "2026-08-27T15:37:56.224018",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\동아일보_main_20260827_152507.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "동아일보",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\동아일보_article_20260827_153807.png",
+      "outlet": "동아일보",
+      "page_type": "article",
+      "url": "https://www.donga.com/news/article/all/20260827/134556726/1",
+      "timestamp": "2026-08-27T15:38:08.663795",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\동아일보_article_20260827_152517.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "‘국회 봉쇄 지휘’ 김현태 前 707단장, 1심서 징역 12년",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "한국일보",
+    "url": "https://www.hankookilbo.com",
+    "timestamp": "2026-08-27T15:38:11.096707",
+    "main": {
+      "snapshot_path": "snapshots\\한국일보_main_20260827_153817.png",
+      "outlet": "한국일보",
+      "page_type": "main",
+      "url": "https://www.hankookilbo.com",
+      "timestamp": "2026-08-27T15:38:18.592869",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국일보_main_20260827_152526.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "한국일보",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\한국일보_article_20260827_153826.png",
+      "outlet": "한국일보",
+      "page_type": "article",
+      "url": "https://www.hankookilbo.com/news/article/A2026082711050001817?dtypecode=pancode_main",
+      "timestamp": "2026-08-27T15:38:28.182161",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국일보_article_20260827_152535.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "네팔 돌발 홍수 왜? 기후변화에 600m 거대 빙하 한번에 붕괴, 재앙 키웠다",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "한국경제",
+    "url": "https://www.hankyung.com",
+    "timestamp": "2026-08-27T15:38:31.189043",
+    "main": {
+      "snapshot_path": "snapshots\\한국경제_main_20260827_153838.png",
+      "outlet": "한국경제",
+      "page_type": "main",
+      "url": "https://www.hankyung.com",
+      "timestamp": "2026-08-27T15:38:38.879598",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국경제_main_20260827_152547.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "성공을 부르는 습관",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\한국경제_article_20260827_153850.png",
+      "outlet": "한국경제",
+      "page_type": "article",
+      "url": "https://www.hankyung.com/article/202608276703i",
+      "timestamp": "2026-08-27T15:38:50.862390",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국경제_article_20260827_152559.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "경제",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  }
+]

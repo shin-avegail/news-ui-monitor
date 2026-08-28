@@ -1,0 +1,62 @@
+[
+  {
+    "outlet": "조선일보",
+    "url": "https://www.chosun.com",
+    "timestamp": "2026-08-25T14:24:52.879457",
+    "checks": [
+      {
+        "selector": "h1",
+        "description": "Main headline",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      },
+      {
+        "selector": ".article-list",
+        "description": "Article list count",
+        "attribute": "text_content",
+        "value": null,
+        "status": "not_found"
+      }
+    ],
+    "status": "success",
+    "error": null,
+    "snapshot_path": "snapshots\\조선일보_20260825_142458.png"
+  },
+  {
+    "outlet": "중앙일보",
+    "url": "https://www.joongang.co.kr",
+    "timestamp": "2026-08-25T14:25:01.994384",
+    "checks": [],
+    "status": "error",
+    "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.joongang.co.kr/\", waiting until \"networkidle\"\n",
+    "snapshot_path": null
+  },
+  {
+    "outlet": "동아일보",
+    "url": "https://www.donga.com",
+    "timestamp": "2026-08-25T14:25:34.015210",
+    "checks": [],
+    "status": "error",
+    "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.donga.com/\", waiting until \"networkidle\"\n",
+    "snapshot_path": null
+  },
+  {
+    "outlet": "한국일보",
+    "url": "https://www.hankookilbo.com",
+    "timestamp": "2026-08-25T14:26:06.039756",
+    "checks": [],
+    "status": "error",
+    "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.hankookilbo.com/\", waiting until \"networkidle\"\n",
+    "snapshot_path": null
+  },
+  {
+    "outlet": "한국경제",
+    "url": "https://www.hankyung.com",
+    "timestamp": "2026-08-25T14:26:38.063367",
+    "checks": [],
+    "status": "error",
+    "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.hankyung.com/\", waiting until \"networkidle\"\n",
+    "snapshot_path": null
+  }
+]
