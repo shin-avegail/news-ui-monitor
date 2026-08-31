@@ -22,7 +22,12 @@
       "Bash(CronList *)",
       "Bash(start *)",
       "Bash(rtk git *)",
-      "Bash(git init *)"
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git remote *)",
+      "WebFetch(domain:shin-avegail.github.io)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)"
     ]
   }
 }

@@ -5,7 +5,7 @@
       "cron": "0 17 * * *",
       "prompt": "python tracker.py",
       "createdAt": 1787727140495,
-      "lastFiredAt": 1787819400303,
+      "lastFiredAt": 1788078600680,
       "recurring": true,
       "createdBySessionId": "355fa1b5-3329-412c-98b9-a78750c44bbb",
       "createdByPid": 19112,
@@ -16,11 +16,11 @@
       "cron": "0 17 * * *",
       "prompt": "cd /d D:\\news_ui_monitor && python tracker.py",
       "createdAt": 1787808598022,
+      "lastFiredAt": 1788078600680,
       "recurring": true,
       "createdBySessionId": "355fa1b5-3329-412c-98b9-a78750c44bbb",
       "createdByPid": 19112,
-      "createdByProcStart": "134321813839770263",
-      "lastFiredAt": 1787819400303
+      "createdByProcStart": "134321813839770263"
     }
   ]
 }

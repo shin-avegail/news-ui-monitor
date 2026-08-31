@@ -1,0 +1,317 @@
+[
+  {
+    "outlet": "조선일보",
+    "url": "https://www.chosun.com",
+    "timestamp": "2026-08-30T17:30:24.788501",
+    "main": {
+      "snapshot_path": "snapshots\\조선일보_main_20260830_173033.png",
+      "outlet": "조선일보",
+      "page_type": "main",
+      "url": "https://www.chosun.com",
+      "timestamp": "2026-08-30T17:30:35.105683",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\조선일보_main_20260828_090314.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\조선일보_article_20260830_173044.png",
+      "outlet": "조선일보",
+      "page_type": "article",
+      "url": "https://www.chosun.com/special/announcement/2026/08/28/W2BK2GO2XBCEBMF4ONQ5KR2M6A/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+      "timestamp": "2026-08-30T17:30:44.849721",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\조선일보_article_20260828_090325.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "AI·재테크부터 국제전략·노후 준비까지… 9월에 찾아오는 멤버십 신규 콘텐츠",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "중앙일보",
+    "url": "https://www.joongang.co.kr",
+    "timestamp": "2026-08-30T17:30:47.119735",
+    "main": {
+      "snapshot_path": "snapshots\\중앙일보_main_20260830_173053.png",
+      "outlet": "중앙일보",
+      "page_type": "main",
+      "url": "https://www.joongang.co.kr",
+      "timestamp": "2026-08-30T17:30:54.935393",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\중앙일보_main_20260828_090335.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\중앙일보_article_20260830_173104.png",
+      "outlet": "중앙일보",
+      "page_type": "article",
+      "url": "https://www.joongang.co.kr/article/25457351",
+      "timestamp": "2026-08-30T17:31:04.848349",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\중앙일보_article_20260828_090346.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "“이 대통령 공소 취소” 외친 김승원, 법무장관 후보로",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "동아일보",
+    "url": "https://www.donga.com",
+    "timestamp": "2026-08-30T17:31:07.098108",
+    "main": {
+      "snapshot_path": "snapshots\\동아일보_main_20260830_173114.png",
+      "outlet": "동아일보",
+      "page_type": "main",
+      "url": "https://www.donga.com",
+      "timestamp": "2026-08-30T17:31:15.758362",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\동아일보_main_20260828_090357.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "동아일보",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\동아일보_article_20260830_173124.png",
+      "outlet": "동아일보",
+      "page_type": "article",
+      "url": "https://www.donga.com/news/Politics/article/all/20260830/134569911/1",
+      "timestamp": "2026-08-30T17:31:25.411671",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\동아일보_article_20260828_090407.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "출국 직전 공항서 ‘교체 통보’…구윤철, 발길 돌리려다 美G20행",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "한국일보",
+    "url": "https://www.hankookilbo.com",
+    "timestamp": "2026-08-30T17:31:27.662704",
+    "main": {
+      "snapshot_path": "snapshots\\한국일보_main_20260830_173133.png",
+      "outlet": "한국일보",
+      "page_type": "main",
+      "url": "https://www.hankookilbo.com",
+      "timestamp": "2026-08-30T17:31:34.742185",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국일보_main_20260828_090416.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "한국일보",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\한국일보_article_20260830_173142.png",
+      "outlet": "한국일보",
+      "page_type": "article",
+      "url": "https://www.hankookilbo.com/news/article/A2026083014290003810?dtypecode=pancode_main",
+      "timestamp": "2026-08-30T17:31:43.402879",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국일보_article_20260828_090425.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "\"이 대통령 공소취소\" 주장했던 김승원… 법무장관 앞 과제 산적",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  },
+  {
+    "outlet": "한국경제",
+    "url": "https://www.hankyung.com",
+    "timestamp": "2026-08-30T17:31:45.679889",
+    "main": {
+      "snapshot_path": "snapshots\\한국경제_main_20260830_173153.png",
+      "outlet": "한국경제",
+      "page_type": "main",
+      "url": "https://www.hankyung.com",
+      "timestamp": "2026-08-30T17:31:54.301659",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국경제_main_20260828_090436.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "성공을 부르는 습관",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\한국경제_article_20260830_173205.png",
+      "outlet": "한국경제",
+      "page_type": "article",
+      "url": "https://www.hankyung.com/article/202608289250g",
+      "timestamp": "2026-08-30T17:32:06.071921",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\한국경제_article_20260828_090451.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "산업",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "status": "success",
+    "error": null
+  }
+]

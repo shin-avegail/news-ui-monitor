@@ -2,16 +2,16 @@
   {
     "outlet": "조선일보",
     "url": "https://www.chosun.com",
-    "timestamp": "2026-08-28T08:48:08.592593",
+    "timestamp": "2026-08-31T10:03:21.269705",
     "main": {
-      "snapshot_path": "snapshots\\조선일보_main_20260828_084822.png",
+      "snapshot_path": "snapshots\\조선일보_main_20260831_100331.png",
       "outlet": "조선일보",
       "page_type": "main",
       "url": "https://www.chosun.com",
-      "timestamp": "2026-08-28T08:48:23.756402",
+      "timestamp": "2026-08-31T10:03:33.041224",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\조선일보_main_20260827_182125.png",
+      "previous_snapshot": "snapshots\\조선일보_main_20260830_173033.png",
       "checks": [
         {
           "selector": "h1",
@@ -32,20 +32,20 @@
       "error": null
     },
     "article": {
-      "snapshot_path": "snapshots\\조선일보_article_20260828_084838.png",
+      "snapshot_path": "snapshots\\조선일보_article_20260831_100342.png",
       "outlet": "조선일보",
       "page_type": "article",
-      "url": "https://www.chosun.com/special/2026/07/26/SPHAIA5OABALXB3N362KLZH6UM/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
-      "timestamp": "2026-08-28T08:48:38.890210",
+      "url": "https://www.chosun.com/special/announcement/2026/08/28/W2BK2GO2XBCEBMF4ONQ5KR2M6A/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+      "timestamp": "2026-08-31T10:03:43.092742",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\조선일보_article_20260827_182136.png",
+      "previous_snapshot": "snapshots\\조선일보_article_20260830_173044.png",
       "checks": [
         {
           "selector": "h1",
           "description": "Main headline",
           "attribute": "text_content",
-          "value": "라떼 한잔 값으로 구독료 10배 넘는 혜택 누리세요",
+          "value": "AI·재테크부터 국제전략·노후 준비까지… 9월에 찾아오는 멤버십 신규 콘텐츠",
           "status": "found"
         },
         {
@@ -65,30 +65,50 @@
   {
     "outlet": "중앙일보",
     "url": "https://www.joongang.co.kr",
-    "timestamp": "2026-08-28T08:48:41.157778",
+    "timestamp": "2026-08-31T10:03:45.352254",
     "main": {
-      "status": "error",
-      "error": "Snapshot processing failed: Page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n",
+      "snapshot_path": "snapshots\\중앙일보_main_20260831_100352.png",
       "outlet": "중앙일보",
       "page_type": "main",
       "url": "https://www.joongang.co.kr",
-      "timestamp": "2026-08-28T08:49:34.109315"
-    },
-    "article": {
-      "snapshot_path": "snapshots\\중앙일보_article_20260828_085020.png",
-      "outlet": "중앙일보",
-      "page_type": "article",
-      "url": "https://www.joongang.co.kr/article/25456940",
-      "timestamp": "2026-08-28T08:50:21.644495",
+      "timestamp": "2026-08-31T10:03:53.504148",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\중앙일보_article_20260827_182157.png",
+      "previous_snapshot": "snapshots\\중앙일보_main_20260830_173053.png",
       "checks": [
         {
           "selector": "h1",
           "description": "Main headline",
           "attribute": "text_content",
-          "value": "[단독]“예비 헬기” 만류에도 띄웠다…권창영 종합특검 ‘헬기 논란’",
+          "value": "",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
+    },
+    "article": {
+      "snapshot_path": "snapshots\\중앙일보_article_20260831_100403.png",
+      "outlet": "중앙일보",
+      "page_type": "article",
+      "url": "https://www.joongang.co.kr/article/25457516",
+      "timestamp": "2026-08-31T10:04:04.771460",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\중앙일보_article_20260830_173104.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "靑 뜻 따라도 문제된다…조희대의 재제청 딜레마",
           "status": "found"
         },
         {
@@ -108,16 +128,16 @@
   {
     "outlet": "동아일보",
     "url": "https://www.donga.com",
-    "timestamp": "2026-08-28T08:50:23.947072",
+    "timestamp": "2026-08-31T10:04:07.083560",
     "main": {
-      "snapshot_path": "snapshots\\동아일보_main_20260828_085049.png",
+      "snapshot_path": "snapshots\\동아일보_main_20260831_100417.png",
       "outlet": "동아일보",
       "page_type": "main",
       "url": "https://www.donga.com",
-      "timestamp": "2026-08-28T08:50:51.204071",
+      "timestamp": "2026-08-31T10:04:18.584482",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\동아일보_main_20260827_182207.png",
+      "previous_snapshot": "snapshots\\동아일보_main_20260830_173114.png",
       "checks": [
         {
           "selector": "h1",
@@ -138,12 +158,32 @@
       "error": null
     },
     "article": {
-      "status": "error",
-      "error": "Navigation failed after 2 attempts: Page.goto: Timeout 10000ms exceeded.\nCall log:\n  - navigating to \"https://www.donga.com/news/Politics/article/all/20260828/134560605/2\", waiting until \"domcontentloaded\"\n",
+      "snapshot_path": "snapshots\\동아일보_article_20260831_100428.png",
       "outlet": "동아일보",
       "page_type": "article",
-      "url": "https://www.donga.com/news/Politics/article/all/20260828/134560605/2",
-      "timestamp": "2026-08-28T08:51:23.907733"
+      "url": "https://www.donga.com/news/article/all/20260831/134572799/2",
+      "timestamp": "2026-08-31T10:04:29.949009",
+      "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+      "no_change_detected": true,
+      "previous_snapshot": "snapshots\\동아일보_article_20260830_173124.png",
+      "checks": [
+        {
+          "selector": "h1",
+          "description": "Main headline",
+          "attribute": "text_content",
+          "value": "공소취소 모임 이끈 ‘찐명’ 법무장관 후보, 형소법 개정도 주도",
+          "status": "found"
+        },
+        {
+          "selector": ".article-list",
+          "description": "Article list count",
+          "attribute": "text_content",
+          "value": null,
+          "status": "not_found"
+        }
+      ],
+      "status": "success",
+      "error": null
     },
     "status": "success",
     "error": null
@@ -151,16 +191,16 @@
   {
     "outlet": "한국일보",
     "url": "https://www.hankookilbo.com",
-    "timestamp": "2026-08-28T08:51:26.103500",
+    "timestamp": "2026-08-31T10:04:32.419700",
     "main": {
-      "snapshot_path": "snapshots\\한국일보_main_20260828_085134.png",
+      "snapshot_path": "snapshots\\한국일보_main_20260831_100439.png",
       "outlet": "한국일보",
       "page_type": "main",
       "url": "https://www.hankookilbo.com",
-      "timestamp": "2026-08-28T08:51:35.290949",
+      "timestamp": "2026-08-31T10:04:40.651614",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\한국일보_main_20260827_182226.png",
+      "previous_snapshot": "snapshots\\한국일보_main_20260830_173133.png",
       "checks": [
         {
           "selector": "h1",
@@ -181,20 +221,20 @@
       "error": null
     },
     "article": {
-      "snapshot_path": "snapshots\\한국일보_article_20260828_085144.png",
+      "snapshot_path": "snapshots\\한국일보_article_20260831_100448.png",
       "outlet": "한국일보",
       "page_type": "article",
-      "url": "https://www.hankookilbo.com/news/article/A2026082720030002082?dtypecode=pancode_main",
-      "timestamp": "2026-08-28T08:51:46.145955",
+      "url": "https://www.hankookilbo.com/news/article/A2026083107490005641?dtypecode=pancode_main",
+      "timestamp": "2026-08-31T10:04:49.855120",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\한국일보_article_20260827_182236.png",
+      "previous_snapshot": "snapshots\\한국일보_article_20260830_173142.png",
       "checks": [
         {
           "selector": "h1",
           "description": "Main headline",
           "attribute": "text_content",
-          "value": "네팔 홍수로 고립됐던 한국인 9명 구출... 연락 두절 9명 머물렀던 숙소는 유실",
+          "value": "터널 작은 틈에 공기 주입… 네팔·티베트, 대홍수 3천여 실종자 구조 '사력'",
           "status": "found"
         },
         {
@@ -214,16 +254,16 @@
   {
     "outlet": "한국경제",
     "url": "https://www.hankyung.com",
-    "timestamp": "2026-08-28T08:51:48.866860",
+    "timestamp": "2026-08-31T10:04:52.476746",
     "main": {
-      "snapshot_path": "snapshots\\한국경제_main_20260828_085155.png",
+      "snapshot_path": "snapshots\\한국경제_main_20260831_100500.png",
       "outlet": "한국경제",
       "page_type": "main",
       "url": "https://www.hankyung.com",
-      "timestamp": "2026-08-28T08:51:56.866955",
+      "timestamp": "2026-08-31T10:05:02.355582",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\한국경제_main_20260827_182249.png",
+      "previous_snapshot": "snapshots\\한국경제_main_20260830_173153.png",
       "checks": [
         {
           "selector": "h1",
@@ -244,20 +284,20 @@
       "error": null
     },
     "article": {
-      "snapshot_path": "snapshots\\한국경제_article_20260828_085212.png",
+      "snapshot_path": "snapshots\\한국경제_article_20260831_100514.png",
       "outlet": "한국경제",
       "page_type": "article",
-      "url": "https://www.hankyung.com/article/202608276077i",
-      "timestamp": "2026-08-28T08:52:13.159098",
+      "url": "https://www.hankyung.com/article/2026083123967",
+      "timestamp": "2026-08-31T10:05:15.415327",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\한국경제_article_20260827_182301.png",
+      "previous_snapshot": "snapshots\\한국경제_article_20260830_173205.png",
       "checks": [
         {
           "selector": "h1",
           "description": "Main headline",
           "attribute": "text_content",
-          "value": "한경프라이스",
+          "value": "경제",
           "status": "found"
         },
         {
