@@ -3500,5 +3500,2541 @@
         "error": null
       }
     ]
+  },
+  {
+    "timestamp": "2026-09-01T18:25:09.443492",
+    "date": "2026-09-01",
+    "time": "18:25:09",
+    "results": [
+      {
+        "outlet": "조선일보",
+        "url": "https://www.chosun.com",
+        "timestamp": "2026-09-01T18:23:19.160353",
+        "main": {
+          "snapshot_path": "snapshots\\조선일보_main_20260901_182327.png",
+          "outlet": "조선일보",
+          "page_type": "main",
+          "url": "https://www.chosun.com",
+          "timestamp": "2026-09-01T18:23:29.621366",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_main_20260831_100331.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\조선일보_article_20260901_182338.png",
+          "outlet": "조선일보",
+          "page_type": "article",
+          "url": "https://www.chosun.com/special/announcement/2026/08/28/W2BK2GO2XBCEBMF4ONQ5KR2M6A/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+          "timestamp": "2026-09-01T18:23:39.870491",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_article_20260831_100342.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "AI·재테크부터 국제전략·노후 준비까지… 9월에 찾아오는 멤버십 신규 콘텐츠",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "중앙일보",
+        "url": "https://www.joongang.co.kr",
+        "timestamp": "2026-09-01T18:23:42.664173",
+        "main": {
+          "snapshot_path": "snapshots\\중앙일보_main_20260901_182349.png",
+          "outlet": "중앙일보",
+          "page_type": "main",
+          "url": "https://www.joongang.co.kr",
+          "timestamp": "2026-09-01T18:23:50.617288",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_main_20260831_100352.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\중앙일보_article_20260901_182400.png",
+          "outlet": "중앙일보",
+          "page_type": "article",
+          "url": "https://www.joongang.co.kr/article/25458163",
+          "timestamp": "2026-09-01T18:24:01.425476",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_article_20260831_100403.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "실업급여 내년부터 月198만→176만원…‘시럽급여’ 논란 없앤다",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "동아일보",
+        "url": "https://www.donga.com",
+        "timestamp": "2026-09-01T18:24:03.737337",
+        "main": {
+          "snapshot_path": "snapshots\\동아일보_main_20260901_182410.png",
+          "outlet": "동아일보",
+          "page_type": "main",
+          "url": "https://www.donga.com",
+          "timestamp": "2026-09-01T18:24:11.508406",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_main_20260831_100417.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "동아일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\동아일보_article_20260901_182420.png",
+          "outlet": "동아일보",
+          "page_type": "article",
+          "url": "https://www.donga.com/news/Economy/article/all/20260901/134584041/1",
+          "timestamp": "2026-09-01T18:24:21.217910",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_article_20260831_100428.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "청년미래적금 소득요건 없애고…출산땐 최대 2000만원 지급",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국일보",
+        "url": "https://www.hankookilbo.com",
+        "timestamp": "2026-09-01T18:24:23.552283",
+        "main": {
+          "snapshot_path": "snapshots\\한국일보_main_20260901_182429.png",
+          "outlet": "한국일보",
+          "page_type": "main",
+          "url": "https://www.hankookilbo.com",
+          "timestamp": "2026-09-01T18:24:30.936693",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_main_20260831_100439.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "한국일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국일보_article_20260901_182439.png",
+          "outlet": "한국일보",
+          "page_type": "article",
+          "url": "https://www.hankookilbo.com/news/article/A2026090116040000193?dtypecode=pancode_main",
+          "timestamp": "2026-09-01T18:24:40.623286",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_article_20260831_100448.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "부동산 세제개편안 대폭 완화… \"투기 잡겠다더니 세금만 깎아줘\" 비판도",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국경제",
+        "url": "https://www.hankyung.com",
+        "timestamp": "2026-09-01T18:24:43.338739",
+        "main": {
+          "snapshot_path": "snapshots\\한국경제_main_20260901_182450.png",
+          "outlet": "한국경제",
+          "page_type": "main",
+          "url": "https://www.hankyung.com",
+          "timestamp": "2026-09-01T18:24:52.832766",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_main_20260831_100500.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "성공을 부르는 습관",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국경제_article_20260901_182505.png",
+          "outlet": "한국경제",
+          "page_type": "article",
+          "url": "https://www.hankyung.com/article/2026090174651",
+          "timestamp": "2026-09-01T18:25:06.068161",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_article_20260831_100514.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "경제",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-09-01T18:42:01.596015",
+    "date": "2026-09-01",
+    "time": "18:42:01",
+    "results": [
+      {
+        "outlet": "조선일보",
+        "url": "https://www.chosun.com",
+        "timestamp": "2026-09-01T18:40:08.567779",
+        "main": {
+          "snapshot_path": "snapshots\\조선일보_main_20260901_184016.png",
+          "outlet": "조선일보",
+          "page_type": "main",
+          "url": "https://www.chosun.com",
+          "timestamp": "2026-09-01T18:40:17.977094",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_main_20260901_182327.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\조선일보_article_20260901_184027.png",
+          "outlet": "조선일보",
+          "page_type": "article",
+          "url": "https://www.chosun.com/special/announcement/2026/08/28/W2BK2GO2XBCEBMF4ONQ5KR2M6A/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+          "timestamp": "2026-09-01T18:40:28.467857",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_article_20260901_182338.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "AI·재테크부터 국제전략·노후 준비까지… 9월에 찾아오는 멤버십 신규 콘텐츠",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "중앙일보",
+        "url": "https://www.joongang.co.kr",
+        "timestamp": "2026-09-01T18:40:31.037075",
+        "main": {
+          "snapshot_path": "snapshots\\중앙일보_main_20260901_184037.png",
+          "outlet": "중앙일보",
+          "page_type": "main",
+          "url": "https://www.joongang.co.kr",
+          "timestamp": "2026-09-01T18:40:39.065927",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_main_20260901_182349.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\중앙일보_article_20260901_184049.png",
+          "outlet": "중앙일보",
+          "page_type": "article",
+          "url": "https://www.joongang.co.kr/article/25458163",
+          "timestamp": "2026-09-01T18:40:50.150253",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_article_20260901_182400.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "실업급여 내년부터 月198만→176만원…‘시럽급여’ 논란 없앤다",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "동아일보",
+        "url": "https://www.donga.com",
+        "timestamp": "2026-09-01T18:40:52.624816",
+        "main": {
+          "snapshot_path": "snapshots\\동아일보_main_20260901_184059.png",
+          "outlet": "동아일보",
+          "page_type": "main",
+          "url": "https://www.donga.com",
+          "timestamp": "2026-09-01T18:41:00.749034",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_main_20260901_182410.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "동아일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\동아일보_article_20260901_184110.png",
+          "outlet": "동아일보",
+          "page_type": "article",
+          "url": "https://www.donga.com/news/Economy/article/all/20260901/134584041/1",
+          "timestamp": "2026-09-01T18:41:11.746882",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_article_20260901_182420.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "청년미래적금 소득요건 없애고…출산땐 최대 2000만원 지급",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국일보",
+        "url": "https://www.hankookilbo.com",
+        "timestamp": "2026-09-01T18:41:14.525066",
+        "main": {
+          "snapshot_path": "snapshots\\한국일보_main_20260901_184120.png",
+          "outlet": "한국일보",
+          "page_type": "main",
+          "url": "https://www.hankookilbo.com",
+          "timestamp": "2026-09-01T18:41:22.474941",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_main_20260901_182429.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "한국일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국일보_article_20260901_184130.png",
+          "outlet": "한국일보",
+          "page_type": "article",
+          "url": "https://www.hankookilbo.com/news/article/A2026090116040000193?dtypecode=pancode_main",
+          "timestamp": "2026-09-01T18:41:32.816265",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_article_20260901_182439.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "여론 악화에 결국 '유턴'한 세제개편안... \"투기 잡겠다더니 세금만 깎아줘\" 비판",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국경제",
+        "url": "https://www.hankyung.com",
+        "timestamp": "2026-09-01T18:41:35.762196",
+        "main": {
+          "snapshot_path": "snapshots\\한국경제_main_20260901_184143.png",
+          "outlet": "한국경제",
+          "page_type": "main",
+          "url": "https://www.hankyung.com",
+          "timestamp": "2026-09-01T18:41:44.976661",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_main_20260901_182450.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "성공을 부르는 습관",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국경제_article_20260901_184157.png",
+          "outlet": "한국경제",
+          "page_type": "article",
+          "url": "https://www.hankyung.com/article/2026090174651",
+          "timestamp": "2026-09-01T18:41:58.089114",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_article_20260901_182505.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "경제",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-09-01T18:44:53.347441",
+    "date": "2026-09-01",
+    "time": "18:44:53",
+    "results": [
+      {
+        "outlet": "조선일보",
+        "url": "https://www.chosun.com",
+        "timestamp": "2026-09-01T18:43:03.409507",
+        "main": {
+          "snapshot_path": "snapshots\\조선일보_main_20260901_184310.png",
+          "outlet": "조선일보",
+          "page_type": "main",
+          "url": "https://www.chosun.com",
+          "timestamp": "2026-09-01T18:43:12.624701",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_main_20260901_184016.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\조선일보_article_20260901_184321.png",
+          "outlet": "조선일보",
+          "page_type": "article",
+          "url": "https://www.chosun.com/special/announcement/2026/08/28/W2BK2GO2XBCEBMF4ONQ5KR2M6A/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+          "timestamp": "2026-09-01T18:43:22.973698",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_article_20260901_184027.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "AI·재테크부터 국제전략·노후 준비까지… 9월에 찾아오는 멤버십 신규 콘텐츠",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "중앙일보",
+        "url": "https://www.joongang.co.kr",
+        "timestamp": "2026-09-01T18:43:25.428230",
+        "main": {
+          "snapshot_path": "snapshots\\중앙일보_main_20260901_184332.png",
+          "outlet": "중앙일보",
+          "page_type": "main",
+          "url": "https://www.joongang.co.kr",
+          "timestamp": "2026-09-01T18:43:33.584652",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_main_20260901_184037.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\중앙일보_article_20260901_184342.png",
+          "outlet": "중앙일보",
+          "page_type": "article",
+          "url": "https://www.joongang.co.kr/article/25458163",
+          "timestamp": "2026-09-01T18:43:43.722737",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_article_20260901_184049.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "실업급여 내년부터 月198만→176만원…‘시럽급여’ 논란 없앤다",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "동아일보",
+        "url": "https://www.donga.com",
+        "timestamp": "2026-09-01T18:43:46.084264",
+        "main": {
+          "snapshot_path": "snapshots\\동아일보_main_20260901_184353.png",
+          "outlet": "동아일보",
+          "page_type": "main",
+          "url": "https://www.donga.com",
+          "timestamp": "2026-09-01T18:43:54.992018",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_main_20260901_184059.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "동아일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\동아일보_article_20260901_184404.png",
+          "outlet": "동아일보",
+          "page_type": "article",
+          "url": "https://www.donga.com/news/Economy/article/all/20260901/134584041/1",
+          "timestamp": "2026-09-01T18:44:05.766412",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_article_20260901_184110.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "청년미래적금 소득요건 없애고…출산땐 최대 2000만원 지급",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국일보",
+        "url": "https://www.hankookilbo.com",
+        "timestamp": "2026-09-01T18:44:08.211171",
+        "main": {
+          "snapshot_path": "snapshots\\한국일보_main_20260901_184414.png",
+          "outlet": "한국일보",
+          "page_type": "main",
+          "url": "https://www.hankookilbo.com",
+          "timestamp": "2026-09-01T18:44:15.952166",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_main_20260901_184120.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "한국일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국일보_article_20260901_184424.png",
+          "outlet": "한국일보",
+          "page_type": "article",
+          "url": "https://www.hankookilbo.com/news/article/A2026090116040000193?dtypecode=pancode_main",
+          "timestamp": "2026-09-01T18:44:25.500845",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_article_20260901_184130.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "여론 악화에 결국 '유턴'한 세제개편안... \"투기 잡겠다더니 세금만 깎아줘\" 비판",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국경제",
+        "url": "https://www.hankyung.com",
+        "timestamp": "2026-09-01T18:44:27.797898",
+        "main": {
+          "snapshot_path": "snapshots\\한국경제_main_20260901_184436.png",
+          "outlet": "한국경제",
+          "page_type": "main",
+          "url": "https://www.hankyung.com",
+          "timestamp": "2026-09-01T18:44:37.370181",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_main_20260901_184143.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "성공을 부르는 습관",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국경제_article_20260901_184449.png",
+          "outlet": "한국경제",
+          "page_type": "article",
+          "url": "https://www.hankyung.com/article/2026090174651",
+          "timestamp": "2026-09-01T18:44:49.875117",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_article_20260901_184157.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "경제",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-09-01T18:50:54.327994",
+    "date": "2026-09-01",
+    "time": "18:50:54",
+    "results": [
+      {
+        "outlet": "조선일보",
+        "url": "https://www.chosun.com",
+        "timestamp": "2026-09-01T18:49:07.597492",
+        "main": {
+          "snapshot_path": "snapshots\\조선일보_main_20260901_184914.png",
+          "outlet": "조선일보",
+          "page_type": "main",
+          "url": "https://www.chosun.com",
+          "timestamp": "2026-09-01T18:49:16.682464",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_main_20260901_184310.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\조선일보_article_20260901_184926.png",
+          "outlet": "조선일보",
+          "page_type": "article",
+          "url": "https://www.chosun.com/special/announcement/2026/08/28/W2BK2GO2XBCEBMF4ONQ5KR2M6A/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+          "timestamp": "2026-09-01T18:49:27.345859",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_article_20260901_184321.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "AI·재테크부터 국제전략·노후 준비까지… 9월에 찾아오는 멤버십 신규 콘텐츠",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "중앙일보",
+        "url": "https://www.joongang.co.kr",
+        "timestamp": "2026-09-01T18:49:29.651289",
+        "main": {
+          "snapshot_path": "snapshots\\중앙일보_main_20260901_184936.png",
+          "outlet": "중앙일보",
+          "page_type": "main",
+          "url": "https://www.joongang.co.kr",
+          "timestamp": "2026-09-01T18:49:37.647557",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_main_20260901_184332.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\중앙일보_article_20260901_184947.png",
+          "outlet": "중앙일보",
+          "page_type": "article",
+          "url": "https://www.joongang.co.kr/article/25458163",
+          "timestamp": "2026-09-01T18:49:48.578100",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_article_20260901_184342.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "실업급여 내년부터 月198만→176만원…‘시럽급여’ 논란 없앤다",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "동아일보",
+        "url": "https://www.donga.com",
+        "timestamp": "2026-09-01T18:49:50.864725",
+        "main": {
+          "snapshot_path": "snapshots\\동아일보_main_20260901_184957.png",
+          "outlet": "동아일보",
+          "page_type": "main",
+          "url": "https://www.donga.com",
+          "timestamp": "2026-09-01T18:49:59.018978",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_main_20260901_184353.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "동아일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\동아일보_article_20260901_185007.png",
+          "outlet": "동아일보",
+          "page_type": "article",
+          "url": "https://www.donga.com/news/Economy/article/all/20260901/134584041/1",
+          "timestamp": "2026-09-01T18:50:08.802157",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_article_20260901_184404.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "청년미래적금 소득요건 없애고…출산땐 최대 2000만원 지급",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국일보",
+        "url": "https://www.hankookilbo.com",
+        "timestamp": "2026-09-01T18:50:11.092796",
+        "main": {
+          "snapshot_path": "snapshots\\한국일보_main_20260901_185017.png",
+          "outlet": "한국일보",
+          "page_type": "main",
+          "url": "https://www.hankookilbo.com",
+          "timestamp": "2026-09-01T18:50:18.401251",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_main_20260901_184414.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "한국일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국일보_article_20260901_185026.png",
+          "outlet": "한국일보",
+          "page_type": "article",
+          "url": "https://www.hankookilbo.com/news/article/A2026090116040000193?dtypecode=pancode_main",
+          "timestamp": "2026-09-01T18:50:27.702343",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_article_20260901_184424.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "여론 악화에 결국 '유턴'한 세제개편안... \"투기 잡겠다더니 세금만 깎아줘\" 비판",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국경제",
+        "url": "https://www.hankyung.com",
+        "timestamp": "2026-09-01T18:50:30.003106",
+        "main": {
+          "snapshot_path": "snapshots\\한국경제_main_20260901_185038.png",
+          "outlet": "한국경제",
+          "page_type": "main",
+          "url": "https://www.hankyung.com",
+          "timestamp": "2026-09-01T18:50:39.050703",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_main_20260901_184436.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "성공을 부르는 습관",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국경제_article_20260901_185050.png",
+          "outlet": "한국경제",
+          "page_type": "article",
+          "url": "https://www.hankyung.com/article/2026090174651",
+          "timestamp": "2026-09-01T18:50:50.973173",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_article_20260901_184449.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "경제",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-09-02T17:26:54.326022",
+    "date": "2026-09-02",
+    "time": "17:26:54",
+    "results": [
+      {
+        "outlet": "조선일보",
+        "url": "https://www.chosun.com",
+        "timestamp": "2026-09-02T17:24:58.040372",
+        "main": {
+          "snapshot_path": "snapshots\\조선일보_main_20260902_172507.png",
+          "outlet": "조선일보",
+          "page_type": "main",
+          "url": "https://www.chosun.com",
+          "timestamp": "2026-09-02T17:25:09.614965",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_main_20260901_184914.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\조선일보_article_20260902_172519.png",
+          "outlet": "조선일보",
+          "page_type": "article",
+          "url": "https://www.chosun.com/special/announcement/2026/08/28/W2BK2GO2XBCEBMF4ONQ5KR2M6A/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+          "timestamp": "2026-09-02T17:25:20.261315",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_article_20260901_184926.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "AI·재테크부터 국제전략·노후 준비까지… 9월에 찾아오는 멤버십 신규 콘텐츠",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "중앙일보",
+        "url": "https://www.joongang.co.kr",
+        "timestamp": "2026-09-02T17:25:22.727876",
+        "main": {
+          "snapshot_path": "snapshots\\중앙일보_main_20260902_172529.png",
+          "outlet": "중앙일보",
+          "page_type": "main",
+          "url": "https://www.joongang.co.kr",
+          "timestamp": "2026-09-02T17:25:31.111394",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_main_20260901_184936.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\중앙일보_article_20260902_172541.png",
+          "outlet": "중앙일보",
+          "page_type": "article",
+          "url": "https://www.joongang.co.kr/article/25458542",
+          "timestamp": "2026-09-02T17:25:42.110636",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_article_20260901_184947.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "‘162조 공룡기금’ 논란…“혁신적 재정 댐”“이재명 정권 쌈짓돈”",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "동아일보",
+        "url": "https://www.donga.com",
+        "timestamp": "2026-09-02T17:25:44.378181",
+        "main": {
+          "snapshot_path": "snapshots\\동아일보_main_20260902_172552.png",
+          "outlet": "동아일보",
+          "page_type": "main",
+          "url": "https://www.donga.com",
+          "timestamp": "2026-09-02T17:25:54.124630",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_main_20260901_184957.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "동아일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\동아일보_article_20260902_172604.png",
+          "outlet": "동아일보",
+          "page_type": "article",
+          "url": "https://www.donga.com/news/Inter/article/all/20260902/134591724/1",
+          "timestamp": "2026-09-02T17:26:09.458681",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_article_20260901_185007.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "美 ‘이에는 이’ 전략 돌입…이란 유조선 직접 겨눠 미사일 쐈다",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국일보",
+        "url": "https://www.hankookilbo.com",
+        "timestamp": "2026-09-02T17:26:11.747709",
+        "main": {
+          "snapshot_path": "snapshots\\한국일보_main_20260902_172618.png",
+          "outlet": "한국일보",
+          "page_type": "main",
+          "url": "https://www.hankookilbo.com",
+          "timestamp": "2026-09-02T17:26:19.587837",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_main_20260901_185017.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "한국일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국일보_article_20260902_172627.png",
+          "outlet": "한국일보",
+          "page_type": "article",
+          "url": "https://www.hankookilbo.com/news/article/A2026090216160001843?dtypecode=pancode_main",
+          "timestamp": "2026-09-02T17:26:29.003346",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_article_20260901_185026.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "\"오히려 2030 여성 여론만 더 악화\"... 용혜인 카드에 난감한 與",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국경제",
+        "url": "https://www.hankyung.com",
+        "timestamp": "2026-09-02T17:26:31.615463",
+        "main": {
+          "snapshot_path": "snapshots\\한국경제_main_20260902_172638.png",
+          "outlet": "한국경제",
+          "page_type": "main",
+          "url": "https://www.hankyung.com",
+          "timestamp": "2026-09-02T17:26:39.100574",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_main_20260901_185038.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "성공을 부르는 습관",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국경제_article_20260902_172650.png",
+          "outlet": "한국경제",
+          "page_type": "article",
+          "url": "https://www.hankyung.com/article/2026090299586",
+          "timestamp": "2026-09-02T17:26:50.675985",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_article_20260901_185050.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "한경프리미엄9\n                AI를 넘어서는 성공투자",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-09-07T10:21:21.361163",
+    "date": "2026-09-07",
+    "time": "10:21:21",
+    "results": [
+      {
+        "outlet": "조선일보",
+        "url": "https://www.chosun.com",
+        "timestamp": "2026-09-07T10:19:31.864981",
+        "main": {
+          "snapshot_path": "snapshots\\조선일보_main_20260907_101940.png",
+          "outlet": "조선일보",
+          "page_type": "main",
+          "url": "https://www.chosun.com",
+          "timestamp": "2026-09-07T10:19:42.006055",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_main_20260902_172507.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\조선일보_article_20260907_101951.png",
+          "outlet": "조선일보",
+          "page_type": "article",
+          "url": "https://www.chosun.com/special/announcement/2026/08/28/W2BK2GO2XBCEBMF4ONQ5KR2M6A/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+          "timestamp": "2026-09-07T10:19:52.052381",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_article_20260902_172519.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "AI·재테크부터 국제전략·노후 준비까지… 9월에 찾아오는 멤버십 신규 콘텐츠",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "중앙일보",
+        "url": "https://www.joongang.co.kr",
+        "timestamp": "2026-09-07T10:19:54.394450",
+        "main": {
+          "snapshot_path": "snapshots\\중앙일보_main_20260907_102001.png",
+          "outlet": "중앙일보",
+          "page_type": "main",
+          "url": "https://www.joongang.co.kr",
+          "timestamp": "2026-09-07T10:20:02.344903",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_main_20260902_172529.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\중앙일보_article_20260907_102012.png",
+          "outlet": "중앙일보",
+          "page_type": "article",
+          "url": "https://www.joongang.co.kr/article/25459633",
+          "timestamp": "2026-09-07T10:20:13.224874",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_article_20260902_172541.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "김승원 “식약처장에 딱 한번 전화·문자…한동훈 청문회 나와라”",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "동아일보",
+        "url": "https://www.donga.com",
+        "timestamp": "2026-09-07T10:20:15.528641",
+        "main": {
+          "snapshot_path": "snapshots\\동아일보_main_20260907_102022.png",
+          "outlet": "동아일보",
+          "page_type": "main",
+          "url": "https://www.donga.com",
+          "timestamp": "2026-09-07T10:20:23.375522",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_main_20260902_172552.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "동아일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "status": "error",
+          "error": "Snapshot processing failed: Page.screenshot: Target crashed \nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+          "outlet": "동아일보",
+          "page_type": "article",
+          "url": "https://www.donga.com/news/Politics/article/all/20260907/134617102/1",
+          "timestamp": "2026-09-07T10:20:35.178768"
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국일보",
+        "url": "https://www.hankookilbo.com",
+        "timestamp": "2026-09-07T10:20:37.372583",
+        "main": {
+          "snapshot_path": "snapshots\\한국일보_main_20260907_102043.png",
+          "outlet": "한국일보",
+          "page_type": "main",
+          "url": "https://www.hankookilbo.com",
+          "timestamp": "2026-09-07T10:20:44.973854",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_main_20260902_172618.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "한국일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국일보_article_20260907_102052.png",
+          "outlet": "한국일보",
+          "page_type": "article",
+          "url": "https://www.hankookilbo.com/news/article/A2026090709290004965?dtypecode=pancode_main",
+          "timestamp": "2026-09-07T10:20:54.416384",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_article_20260902_172627.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "반격 나선 김승원 \"식약처에 부정청탁 없었다… 한동훈 형사처벌 대상\"",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국경제",
+        "url": "https://www.hankyung.com",
+        "timestamp": "2026-09-07T10:20:57.339663",
+        "main": {
+          "snapshot_path": "snapshots\\한국경제_main_20260907_102104.png",
+          "outlet": "한국경제",
+          "page_type": "main",
+          "url": "https://www.hankyung.com",
+          "timestamp": "2026-09-07T10:21:05.696798",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_main_20260902_172638.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "성공을 부르는 습관",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국경제_article_20260907_102116.png",
+          "outlet": "한국경제",
+          "page_type": "article",
+          "url": "https://www.hankyung.com/article/202609077331g",
+          "timestamp": "2026-09-07T10:21:17.807103",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_article_20260902_172650.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "산업",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-09-07T13:01:09.696562",
+    "date": "2026-09-07",
+    "time": "13:01:09",
+    "results": [
+      {
+        "outlet": "조선일보",
+        "url": "https://www.chosun.com",
+        "timestamp": "2026-09-07T12:59:18.830074",
+        "main": {
+          "snapshot_path": "snapshots\\조선일보_main_20260907_125927.png",
+          "outlet": "조선일보",
+          "page_type": "main",
+          "url": "https://www.chosun.com",
+          "timestamp": "2026-09-07T12:59:28.660135",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_main_20260907_101940.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\조선일보_article_20260907_125938.png",
+          "outlet": "조선일보",
+          "page_type": "article",
+          "url": "https://www.chosun.com/special/announcement/2026/08/28/W2BK2GO2XBCEBMF4ONQ5KR2M6A/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+          "timestamp": "2026-09-07T12:59:39.524013",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_article_20260907_101951.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "AI·재테크부터 국제전략·노후 준비까지… 9월에 찾아오는 멤버십 신규 콘텐츠",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "중앙일보",
+        "url": "https://www.joongang.co.kr",
+        "timestamp": "2026-09-07T12:59:41.850472",
+        "main": {
+          "snapshot_path": "snapshots\\중앙일보_main_20260907_125948.png",
+          "outlet": "중앙일보",
+          "page_type": "main",
+          "url": "https://www.joongang.co.kr",
+          "timestamp": "2026-09-07T12:59:49.895377",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_main_20260907_102001.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\중앙일보_article_20260907_125959.png",
+          "outlet": "중앙일보",
+          "page_type": "article",
+          "url": "https://www.joongang.co.kr/article/25459659",
+          "timestamp": "2026-09-07T13:00:00.168532",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_article_20260907_102012.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "한동훈 “민주당 오빠들 더 나온다”…공개한 문자엔 ‘송영길 여우’",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "동아일보",
+        "url": "https://www.donga.com",
+        "timestamp": "2026-09-07T13:00:02.492158",
+        "main": {
+          "snapshot_path": "snapshots\\동아일보_main_20260907_130009.png",
+          "outlet": "동아일보",
+          "page_type": "main",
+          "url": "https://www.donga.com",
+          "timestamp": "2026-09-07T13:00:10.448625",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_main_20260907_102022.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "동아일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "status": "error",
+          "error": "Snapshot processing failed: Page.screenshot: Target crashed \nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+          "outlet": "동아일보",
+          "page_type": "article",
+          "url": "https://www.donga.com/news/Politics/article/all/20260907/134617879/2",
+          "timestamp": "2026-09-07T13:00:22.335927"
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국일보",
+        "url": "https://www.hankookilbo.com",
+        "timestamp": "2026-09-07T13:00:24.532962",
+        "main": {
+          "snapshot_path": "snapshots\\한국일보_main_20260907_130030.png",
+          "outlet": "한국일보",
+          "page_type": "main",
+          "url": "https://www.hankookilbo.com",
+          "timestamp": "2026-09-07T13:00:31.847618",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_main_20260907_102043.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "한국일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국일보_article_20260907_130039.png",
+          "outlet": "한국일보",
+          "page_type": "article",
+          "url": "https://www.hankookilbo.com/news/article/A2026090709290004965?dtypecode=pancode_main",
+          "timestamp": "2026-09-07T13:00:41.689566",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_article_20260907_102052.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "\"한동훈 나와라\" 반격 나선 김승원... \"식약처에 부정청탁 없었다, 민원은 더 신중했어야\"",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국경제",
+        "url": "https://www.hankyung.com",
+        "timestamp": "2026-09-07T13:00:44.596244",
+        "main": {
+          "snapshot_path": "snapshots\\한국경제_main_20260907_130051.png",
+          "outlet": "한국경제",
+          "page_type": "main",
+          "url": "https://www.hankyung.com",
+          "timestamp": "2026-09-07T13:00:53.980958",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_main_20260907_102104.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "성공을 부르는 습관",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국경제_article_20260907_130105.png",
+          "outlet": "한국경제",
+          "page_type": "article",
+          "url": "https://www.hankyung.com/article/2026090437256",
+          "timestamp": "2026-09-07T13:01:06.107838",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_article_20260907_102116.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "집코노미",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-09-07T13:19:29.170395",
+    "date": "2026-09-07",
+    "time": "13:19:29",
+    "results": [
+      {
+        "outlet": "조선일보",
+        "url": "https://www.chosun.com",
+        "timestamp": "2026-09-07T13:17:42.713312",
+        "main": {
+          "snapshot_path": "snapshots\\조선일보_main_20260907_131750.png",
+          "outlet": "조선일보",
+          "page_type": "main",
+          "url": "https://www.chosun.com",
+          "timestamp": "2026-09-07T13:17:51.979439",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_main_20260907_125927.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\조선일보_article_20260907_131801.png",
+          "outlet": "조선일보",
+          "page_type": "article",
+          "url": "https://www.chosun.com/special/announcement/2026/08/28/W2BK2GO2XBCEBMF4ONQ5KR2M6A/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
+          "timestamp": "2026-09-07T13:18:02.250509",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\조선일보_article_20260907_125938.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "AI·재테크부터 국제전략·노후 준비까지… 9월에 찾아오는 멤버십 신규 콘텐츠",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "중앙일보",
+        "url": "https://www.joongang.co.kr",
+        "timestamp": "2026-09-07T13:18:04.584274",
+        "main": {
+          "snapshot_path": "snapshots\\중앙일보_main_20260907_131811.png",
+          "outlet": "중앙일보",
+          "page_type": "main",
+          "url": "https://www.joongang.co.kr",
+          "timestamp": "2026-09-07T13:18:12.467865",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_main_20260907_125948.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\중앙일보_article_20260907_131821.png",
+          "outlet": "중앙일보",
+          "page_type": "article",
+          "url": "https://www.joongang.co.kr/article/25459659",
+          "timestamp": "2026-09-07T13:18:22.645296",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\중앙일보_article_20260907_125959.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "한동훈 “민주당 오빠들 더 나온다”…공개한 문자엔 ‘송영길 여우’",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "동아일보",
+        "url": "https://www.donga.com",
+        "timestamp": "2026-09-07T13:18:24.888954",
+        "main": {
+          "snapshot_path": "snapshots\\동아일보_main_20260907_131832.png",
+          "outlet": "동아일보",
+          "page_type": "main",
+          "url": "https://www.donga.com",
+          "timestamp": "2026-09-07T13:18:33.677182",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_main_20260907_130009.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "동아일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\동아일보_article_20260907_131842.png",
+          "outlet": "동아일보",
+          "page_type": "article",
+          "url": "https://www.donga.com/news/article/all/20260907/134617727/2",
+          "timestamp": "2026-09-07T13:18:43.111575",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\동아일보_article_20260902_172604.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "파주 카페 냉동창고에 60대女 시신…업주 긴급체포",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국일보",
+        "url": "https://www.hankookilbo.com",
+        "timestamp": "2026-09-07T13:18:45.412052",
+        "main": {
+          "snapshot_path": "snapshots\\한국일보_main_20260907_131851.png",
+          "outlet": "한국일보",
+          "page_type": "main",
+          "url": "https://www.hankookilbo.com",
+          "timestamp": "2026-09-07T13:18:53.017070",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_main_20260907_130030.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "한국일보",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국일보_article_20260907_131900.png",
+          "outlet": "한국일보",
+          "page_type": "article",
+          "url": "https://www.hankookilbo.com/news/article/A2026090709290004965?dtypecode=pancode_main",
+          "timestamp": "2026-09-07T13:19:02.494067",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국일보_article_20260907_130039.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "\"한동훈 나와라\" 반격 나선 김승원... \"식약처에 부정청탁 없었다, 민원은 더 신중했어야\"",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      },
+      {
+        "outlet": "한국경제",
+        "url": "https://www.hankyung.com",
+        "timestamp": "2026-09-07T13:19:05.253673",
+        "main": {
+          "snapshot_path": "snapshots\\한국경제_main_20260907_131912.png",
+          "outlet": "한국경제",
+          "page_type": "main",
+          "url": "https://www.hankyung.com",
+          "timestamp": "2026-09-07T13:19:13.097962",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_main_20260907_130051.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "성공을 부르는 습관",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "article": {
+          "snapshot_path": "snapshots\\한국경제_article_20260907_131925.png",
+          "outlet": "한국경제",
+          "page_type": "article",
+          "url": "https://www.hankyung.com/article/2026090437256",
+          "timestamp": "2026-09-07T13:19:25.728100",
+          "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
+          "no_change_detected": true,
+          "previous_snapshot": "snapshots\\한국경제_article_20260907_130105.png",
+          "checks": [
+            {
+              "selector": "h1",
+              "description": "Main headline",
+              "attribute": "text_content",
+              "value": "집코노미",
+              "status": "found"
+            },
+            {
+              "selector": ".article-list",
+              "description": "Article list count",
+              "attribute": "text_content",
+              "value": null,
+              "status": "not_found"
+            }
+          ],
+          "status": "success",
+          "error": null
+        },
+        "status": "success",
+        "error": null
+      }
+    ]
   }
 ]

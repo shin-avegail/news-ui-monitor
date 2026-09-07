@@ -2,16 +2,16 @@
   {
     "outlet": "조선일보",
     "url": "https://www.chosun.com",
-    "timestamp": "2026-08-31T10:03:21.269705",
+    "timestamp": "2026-09-07T13:17:42.713312",
     "main": {
-      "snapshot_path": "snapshots\\조선일보_main_20260831_100331.png",
+      "snapshot_path": "snapshots\\조선일보_main_20260907_131750.png",
       "outlet": "조선일보",
       "page_type": "main",
       "url": "https://www.chosun.com",
-      "timestamp": "2026-08-31T10:03:33.041224",
+      "timestamp": "2026-09-07T13:17:51.979439",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\조선일보_main_20260830_173033.png",
+      "previous_snapshot": "snapshots\\조선일보_main_20260907_125927.png",
       "checks": [
         {
           "selector": "h1",
@@ -32,14 +32,14 @@
       "error": null
     },
     "article": {
-      "snapshot_path": "snapshots\\조선일보_article_20260831_100342.png",
+      "snapshot_path": "snapshots\\조선일보_article_20260907_131801.png",
       "outlet": "조선일보",
       "page_type": "article",
       "url": "https://www.chosun.com/special/announcement/2026/08/28/W2BK2GO2XBCEBMF4ONQ5KR2M6A/?utm_source=chosun&utm_medium=membership&utm_campaign=pick&utm_content=pick_01",
-      "timestamp": "2026-08-31T10:03:43.092742",
+      "timestamp": "2026-09-07T13:18:02.250509",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\조선일보_article_20260830_173044.png",
+      "previous_snapshot": "snapshots\\조선일보_article_20260907_125938.png",
       "checks": [
         {
           "selector": "h1",
@@ -65,16 +65,16 @@
   {
     "outlet": "중앙일보",
     "url": "https://www.joongang.co.kr",
-    "timestamp": "2026-08-31T10:03:45.352254",
+    "timestamp": "2026-09-07T13:18:04.584274",
     "main": {
-      "snapshot_path": "snapshots\\중앙일보_main_20260831_100352.png",
+      "snapshot_path": "snapshots\\중앙일보_main_20260907_131811.png",
       "outlet": "중앙일보",
       "page_type": "main",
       "url": "https://www.joongang.co.kr",
-      "timestamp": "2026-08-31T10:03:53.504148",
+      "timestamp": "2026-09-07T13:18:12.467865",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\중앙일보_main_20260830_173053.png",
+      "previous_snapshot": "snapshots\\중앙일보_main_20260907_125948.png",
       "checks": [
         {
           "selector": "h1",
@@ -95,20 +95,20 @@
       "error": null
     },
     "article": {
-      "snapshot_path": "snapshots\\중앙일보_article_20260831_100403.png",
+      "snapshot_path": "snapshots\\중앙일보_article_20260907_131821.png",
       "outlet": "중앙일보",
       "page_type": "article",
-      "url": "https://www.joongang.co.kr/article/25457516",
-      "timestamp": "2026-08-31T10:04:04.771460",
+      "url": "https://www.joongang.co.kr/article/25459659",
+      "timestamp": "2026-09-07T13:18:22.645296",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\중앙일보_article_20260830_173104.png",
+      "previous_snapshot": "snapshots\\중앙일보_article_20260907_125959.png",
       "checks": [
         {
           "selector": "h1",
           "description": "Main headline",
           "attribute": "text_content",
-          "value": "靑 뜻 따라도 문제된다…조희대의 재제청 딜레마",
+          "value": "한동훈 “민주당 오빠들 더 나온다”…공개한 문자엔 ‘송영길 여우’",
           "status": "found"
         },
         {
@@ -128,16 +128,16 @@
   {
     "outlet": "동아일보",
     "url": "https://www.donga.com",
-    "timestamp": "2026-08-31T10:04:07.083560",
+    "timestamp": "2026-09-07T13:18:24.888954",
     "main": {
-      "snapshot_path": "snapshots\\동아일보_main_20260831_100417.png",
+      "snapshot_path": "snapshots\\동아일보_main_20260907_131832.png",
       "outlet": "동아일보",
       "page_type": "main",
       "url": "https://www.donga.com",
-      "timestamp": "2026-08-31T10:04:18.584482",
+      "timestamp": "2026-09-07T13:18:33.677182",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\동아일보_main_20260830_173114.png",
+      "previous_snapshot": "snapshots\\동아일보_main_20260907_130009.png",
       "checks": [
         {
           "selector": "h1",
@@ -158,20 +158,20 @@
       "error": null
     },
     "article": {
-      "snapshot_path": "snapshots\\동아일보_article_20260831_100428.png",
+      "snapshot_path": "snapshots\\동아일보_article_20260907_131842.png",
       "outlet": "동아일보",
       "page_type": "article",
-      "url": "https://www.donga.com/news/article/all/20260831/134572799/2",
-      "timestamp": "2026-08-31T10:04:29.949009",
+      "url": "https://www.donga.com/news/article/all/20260907/134617727/2",
+      "timestamp": "2026-09-07T13:18:43.111575",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\동아일보_article_20260830_173124.png",
+      "previous_snapshot": "snapshots\\동아일보_article_20260902_172604.png",
       "checks": [
         {
           "selector": "h1",
           "description": "Main headline",
           "attribute": "text_content",
-          "value": "공소취소 모임 이끈 ‘찐명’ 법무장관 후보, 형소법 개정도 주도",
+          "value": "파주 카페 냉동창고에 60대女 시신…업주 긴급체포",
           "status": "found"
         },
         {
@@ -191,16 +191,16 @@
   {
     "outlet": "한국일보",
     "url": "https://www.hankookilbo.com",
-    "timestamp": "2026-08-31T10:04:32.419700",
+    "timestamp": "2026-09-07T13:18:45.412052",
     "main": {
-      "snapshot_path": "snapshots\\한국일보_main_20260831_100439.png",
+      "snapshot_path": "snapshots\\한국일보_main_20260907_131851.png",
       "outlet": "한국일보",
       "page_type": "main",
       "url": "https://www.hankookilbo.com",
-      "timestamp": "2026-08-31T10:04:40.651614",
+      "timestamp": "2026-09-07T13:18:53.017070",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\한국일보_main_20260830_173133.png",
+      "previous_snapshot": "snapshots\\한국일보_main_20260907_130030.png",
       "checks": [
         {
           "selector": "h1",
@@ -221,20 +221,20 @@
       "error": null
     },
     "article": {
-      "snapshot_path": "snapshots\\한국일보_article_20260831_100448.png",
+      "snapshot_path": "snapshots\\한국일보_article_20260907_131900.png",
       "outlet": "한국일보",
       "page_type": "article",
-      "url": "https://www.hankookilbo.com/news/article/A2026083107490005641?dtypecode=pancode_main",
-      "timestamp": "2026-08-31T10:04:49.855120",
+      "url": "https://www.hankookilbo.com/news/article/A2026090709290004965?dtypecode=pancode_main",
+      "timestamp": "2026-09-07T13:19:02.494067",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\한국일보_article_20260830_173142.png",
+      "previous_snapshot": "snapshots\\한국일보_article_20260907_130039.png",
       "checks": [
         {
           "selector": "h1",
           "description": "Main headline",
           "attribute": "text_content",
-          "value": "터널 작은 틈에 공기 주입… 네팔·티베트, 대홍수 3천여 실종자 구조 '사력'",
+          "value": "\"한동훈 나와라\" 반격 나선 김승원... \"식약처에 부정청탁 없었다, 민원은 더 신중했어야\"",
           "status": "found"
         },
         {
@@ -254,16 +254,16 @@
   {
     "outlet": "한국경제",
     "url": "https://www.hankyung.com",
-    "timestamp": "2026-08-31T10:04:52.476746",
+    "timestamp": "2026-09-07T13:19:05.253673",
     "main": {
-      "snapshot_path": "snapshots\\한국경제_main_20260831_100500.png",
+      "snapshot_path": "snapshots\\한국경제_main_20260907_131912.png",
       "outlet": "한국경제",
       "page_type": "main",
       "url": "https://www.hankyung.com",
-      "timestamp": "2026-08-31T10:05:02.355582",
+      "timestamp": "2026-09-07T13:19:13.097962",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\한국경제_main_20260830_173153.png",
+      "previous_snapshot": "snapshots\\한국경제_main_20260907_130051.png",
       "checks": [
         {
           "selector": "h1",
@@ -284,20 +284,20 @@
       "error": null
     },
     "article": {
-      "snapshot_path": "snapshots\\한국경제_article_20260831_100514.png",
+      "snapshot_path": "snapshots\\한국경제_article_20260907_131925.png",
       "outlet": "한국경제",
       "page_type": "article",
-      "url": "https://www.hankyung.com/article/2026083123967",
-      "timestamp": "2026-08-31T10:05:15.415327",
+      "url": "https://www.hankyung.com/article/2026090437256",
+      "timestamp": "2026-09-07T13:19:25.728100",
       "gemini_analysis": "특이 UI/신규 서비스 변경 사항 없음",
       "no_change_detected": true,
-      "previous_snapshot": "snapshots\\한국경제_article_20260830_173205.png",
+      "previous_snapshot": "snapshots\\한국경제_article_20260907_130105.png",
       "checks": [
         {
           "selector": "h1",
           "description": "Main headline",
           "attribute": "text_content",
-          "value": "경제",
+          "value": "집코노미",
           "status": "found"
         },
         {
