@@ -17,9 +17,9 @@ function run(cmd, args, { timeout = 60000, collectStderr = false } = {}) {
 
 function checkFfmpeg() {
   return new Promise(resolve => {
-    execFile('ffmpeg', ['-version'], (e, out) => {
+    execFile('ffmpeg', ['-version'], { timeout: 10000, windowsHide: true }, (e, out) => {
       if (e) return resolve({ ok: false });
-      execFile('ffprobe', ['-version'], e2 => resolve({ ok: !e2, version: String(out).split('\n')[0] }));
+      execFile('ffprobe', ['-version'], { timeout: 10000, windowsHide: true }, e2 => resolve({ ok: !e2, version: String(out).split('\n')[0] }));
     });
   });
 }

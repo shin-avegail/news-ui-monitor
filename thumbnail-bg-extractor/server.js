@@ -95,9 +95,14 @@ const cleanup = () => { fs.rmSync(TMP, { recursive: true, force: true }); proces
 process.on('SIGINT', cleanup); process.on('SIGTERM', cleanup);
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, '127.0.0.1', async () => {
-  const f = await ff.checkFfmpeg();
+const server = app.listen(PORT, '127.0.0.1', () => {
   console.log(`\n썸네일 배경 후보 추출기 실행 중 → http://localhost:${PORT}`);
-  if (!f.ok) console.log('⚠ ffmpeg 를 찾지 못했습니다. README.md 의 "ffmpeg 설치" 를 먼저 따라 해주세요.');
   console.log(provider.name === 'none' ? 'AI 선별: 사용 안 함' : provider.hasKey ? `AI 선별: ${provider.name} 사용` : 'AI 선별: API 키 없음 → 화질 기준 6장으로 동작');
+  ff.checkFfmpeg().then(f => {
+    console.log(f.ok ? `ffmpeg 확인됨: ${f.version}` : '⚠ ffmpeg 를 찾지 못했습니다. README.md 의 "ffmpeg 설치" 를 먼저 따라 해주세요. (설치 후 PowerShell 을 새로 열어야 합니다)');
+  });
+});
+server.on('error', e => {
+  console.log(e.code === 'EADDRINUSE' ? `⚠ ${PORT} 포트를 다른 프로그램이 쓰고 있습니다. 이전에 켜둔 창을 닫거나 .env 에 PORT=3001 을 추가하세요.` : `⚠ 서버를 시작하지 못했습니다: ${e.message}`);
+  process.exit(1);
 });
