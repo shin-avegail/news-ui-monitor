@@ -84,7 +84,7 @@ function renderResult(it) {
   const banner = j.visionStatus && j.visionStatus !== 'ok' ? `<div class="banner">⚠ ${esc(j.visionNote)}</div>` : '';
   const cards = shown.map((r, i) => `<div class="cand"><img loading="lazy" src="${frameUrl(it, r.t)}" data-t="${r.t}" alt="후보 ${i + 1}">
     <div class="meta"><span class="time">${mmss(r.t)}</span> <small>${r.source === 'ai' ? `AI ${Math.round(r.score)}점` : '화질순'}</small>
-    <div class="reason">${esc(r.reason)}</div><a class="btn" href="${frameUrl(it, r.t, '&fmt=png&dl=1')}" download>다운로드</a></div></div>`).join('');
+    <div class="reason">${esc(r.reason)}</div><a class="btn" href="${frameUrl(it, r.t, '&fmt=png&dl=1')}" download>다운로드</a> <button class="copy ghost" data-t="${r.t}">복사</button></div></div>`).join('');
   const more = it.shown < j.ranked.length ? `<div class="row"><button class="more ghost">후보 더 보기 (${j.ranked.length - it.shown}장 남음)</button></div>` : '';
   const N = Math.min(40, Math.max(10, Math.round(j.duration / 12)));
   const cells = Array.from({ length: N }, (_, i) => { const t = (i + 0.5) * j.duration / N; return `<figure data-t="${t.toFixed(2)}"><img loading="lazy" src="${frameUrl(it, t, '&w=160')}" alt=""><span>${mmss(t)}</span></figure>`; }).join('');
@@ -102,6 +102,7 @@ function bind(it) {
   if (rm) rm.onclick = () => { if (it.job) fetch(`/api/jobs/${it.job.id}`, { method: 'DELETE' }); clearInterval(it.timer); it.el.remove(); };
   const more = it.el.querySelector('.more');
   if (more) more.onclick = () => { it.shown += 6; render(it); };
+  it.el.querySelectorAll('.copy').forEach(b => b.onclick = () => copyFrame(it, parseFloat(b.dataset.t), b));
   it.el.querySelectorAll('.cand img').forEach(img => img.onclick = () => openDlg(it, parseFloat(img.dataset.t)));
   it.el.querySelectorAll('.strip figure').forEach(f => f.onclick = () => openDlg(it, parseFloat(f.dataset.t)));
 }
@@ -133,6 +134,18 @@ async function poll(it) {
   } catch { /* 일시 오류는 다음 주기에 재시도 */ }
 }
 
+/* ---------- 이미지 복사 (원본 해상도 PNG를 클립보드로) ---------- */
+async function copyFrame(it, t, btn) {
+  const old = btn.textContent;
+  btn.textContent = '복사 중…'; btn.disabled = true;
+  try {
+    const blob = await (await fetch(frameUrl(it, t, '&fmt=png'))).blob();
+    await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
+    btn.textContent = '복사됨 ✓';
+  } catch { btn.textContent = '복사 실패'; }
+  setTimeout(() => { btn.textContent = old; btn.disabled = false; }, 1500);
+}
+
 /* ---------- 큰 이미지 보기 / 저장 ---------- */
 let cur = null;
 const dlg = $('#dlg');
@@ -144,6 +157,7 @@ function showDlg() {
   $('#dlgDown').href = frameUrl(it, tt, '&fmt=png&dl=1');
 }
 function openDlg(it, t) { cur = { it, t }; showDlg(); if (!dlg.open) dlg.showModal(); }
+$('#dlgCopy').onclick = () => copyFrame(cur.it, cur.t, $('#dlgCopy'));
 $('#dlgClose').onclick = () => dlg.close();
 $('#dlgPrev').onclick = () => { cur.t -= 1; showDlg(); };
 $('#dlgNext').onclick = () => { cur.t += 1; showDlg(); };

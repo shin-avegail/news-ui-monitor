@@ -52,6 +52,13 @@ async function score({ title, frames, apiKey, baseUrl, model, timeoutMs = 90000 
     return parseScores(extractText(await res.json()));
   } catch (e) {
     if (e.name === 'AbortError') throw new Error('Grok API 응답 시간 초과');
+    if (e.message === 'fetch failed') {
+      const c = e.cause && (e.cause.code || e.cause.message) || '원인 불명';
+      const hint = /CERT|SSL|TLS|ISSUER/i.test(c) ? ' — 회사/보안 프로그램이 인증서를 바꾸는 네트워크일 수 있음'
+        : /ENOTFOUND|EAI_AGAIN/.test(c) ? ' — 인터넷 또는 DNS 문제'
+        : /ECONNRESET|ECONNREFUSED|ETIMEDOUT|UND_ERR/.test(c) ? ' — 방화벽·프록시 또는 네트워크 차단일 수 있음' : '';
+      throw new Error(`xAI 서버에 연결하지 못했습니다 [${c}]${hint}`);
+    }
     throw e;
   } finally { clearTimeout(timer); }
 }

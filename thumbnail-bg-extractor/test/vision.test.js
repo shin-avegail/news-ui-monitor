@@ -50,3 +50,7 @@ test('API 오류는 예외 (→ 파이프라인이 화질 기준으로 대체)',
     await assert.rejects(score({ title: 't', frames: [{ id: 0, path: jpg }], apiKey: 'K', baseUrl: `http://127.0.0.1:${srv.address().port}`, model: 'm' }), /HTTP 401/);
   } finally { srv.close(); fs.rmSync(jpg, { force: true }); }
 });
+
+test('접속 실패는 원인 코드가 보이는 문구로 안내', async () => {
+  await assert.rejects(score({ title: 't', frames: [], apiKey: 'K', baseUrl: 'http://127.0.0.1:59999', model: 'm' }), /xAI 서버에 연결하지 못했습니다 \[ECONNREFUSED\]/);
+});
