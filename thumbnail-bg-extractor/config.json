@@ -1,0 +1,19 @@
+{
+  "vision": {
+    "provider": "grok",
+    "maxFramesToSend": 30,
+    "timeoutMs": 90000
+  },
+  "providers": {
+    "grok": {
+      "baseUrl": "https://api.x.ai/v1",
+      "model": "grok-4.7",
+      "apiKeyEnv": "XAI_API_KEY",
+      "modelEnv": "XAI_MODEL"
+    }
+  },
+  "frames": {
+    "targetCandidatesPerVideo": { "secondsPerFrame": 15, "min": 16, "max": 48 },
+    "concurrency": 6
+  }
+}

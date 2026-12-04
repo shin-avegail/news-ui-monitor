@@ -1,0 +1,15 @@
+{
+  "name": "thumbnail-bg-extractor",
+  "version": "1.0.0",
+  "description": "뉴스 영상에서 썸네일 배경 후보 프레임 6장을 뽑아주는 로컬 도구",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": { "node": ">=20.12" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.0.0"
+  }
+}
