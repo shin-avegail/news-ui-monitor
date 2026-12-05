@@ -1,6 +1,6 @@
 {
   "vision": {
-    "provider": "grok",
+    "provider": "gemini",
     "maxFramesToSend": 30,
     "timeoutMs": 90000
   },
@@ -10,10 +10,20 @@
       "model": "grok-4.7",
       "apiKeyEnv": "XAI_API_KEY",
       "modelEnv": "XAI_MODEL"
+    },
+    "gemini": {
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta",
+      "model": "gemini-2.5-flash",
+      "apiKeyEnv": "GEMINI_API_KEY",
+      "modelEnv": "GEMINI_MODEL"
     }
   },
   "frames": {
-    "targetCandidatesPerVideo": { "secondsPerFrame": 15, "min": 16, "max": 48 },
+    "targetCandidatesPerVideo": {
+      "secondsPerFrame": 15,
+      "min": 16,
+      "max": 48
+    },
     "concurrency": 6
   }
 }

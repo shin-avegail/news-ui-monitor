@@ -54,3 +54,41 @@ test('API 오류는 예외 (→ 파이프라인이 화질 기준으로 대체)',
 test('접속 실패는 원인 코드가 보이는 문구로 안내', async () => {
   await assert.rejects(score({ title: 't', frames: [], apiKey: 'K', baseUrl: 'http://127.0.0.1:59999', model: 'm' }), /xAI 서버에 연결하지 못했습니다 \[ECONNREFUSED\]/);
 });
+
+test('Gemini: generateContent 형식(키는 헤더, inline_data 이미지, 제목)으로 전송하고 점수 파싱', async () => {
+  const gemini = require('../src/vision/gemini.js');
+  let seen;
+  const srv = http.createServer((req, res) => {
+    let b = ''; req.on('data', d => b += d);
+    req.on('end', () => { seen = { url: req.url, key: req.headers['x-goog-api-key'], auth: req.headers.authorization, body: JSON.parse(b) };
+      res.setHeader('Content-Type', 'application/json');
+      res.end(JSON.stringify({ candidates: [{ content: { parts: [{ text: '[{"id":0,"score":77,"reason":"현장"}]' }] } }] })); });
+  }).listen(0);
+  const jpg = path.join(os.tmpdir(), 'vtest3.jpg'); fs.writeFileSync(jpg, Buffer.from([0xff, 0xd8, 0xff, 0xd9]));
+  try {
+    const out = await gemini.score({ title: '제미나이 제목', frames: [{ id: 0, path: jpg }], apiKey: 'GKEY', baseUrl: `http://127.0.0.1:${srv.address().port}/v1beta`, model: 'm-test' });
+    assert.deepEqual(out, [{ id: 0, score: 77, reason: '현장' }]);
+    assert.equal(seen.url, '/v1beta/models/m-test:generateContent');
+    assert.equal(seen.key, 'GKEY');
+    assert.equal(seen.auth, undefined);
+    const parts = seen.body.contents[0].parts;
+    assert.ok(parts[0].text.includes('제미나이 제목'));
+    assert.ok(parts.some(p => p.inline_data && p.inline_data.mime_type === 'image/jpeg' && p.inline_data.data));
+    assert.ok(!JSON.stringify(seen.body).includes('GKEY'));
+  } finally { srv.close(); fs.rmSync(jpg, { force: true }); }
+});
+
+test('Gemini: 오류 응답과 빈 응답은 예외 (→ 화질 기준으로 대체)', async () => {
+  const gemini = require('../src/vision/gemini.js');
+  let mode = 'err';
+  const srv = http.createServer((req, res) => { req.resume(); req.on('end', () => {
+    if (mode === 'err') { res.statusCode = 429; return res.end('quota'); }
+    res.setHeader('Content-Type', 'application/json'); res.end(JSON.stringify({ candidates: [] })); }); }).listen(0);
+  const jpg = path.join(os.tmpdir(), 'vtest4.jpg'); fs.writeFileSync(jpg, Buffer.from([0xff, 0xd8, 0xff, 0xd9]));
+  const args = () => ({ title: 't', frames: [{ id: 0, path: jpg }], apiKey: 'K', baseUrl: `http://127.0.0.1:${srv.address().port}`, model: 'm' });
+  try {
+    await assert.rejects(gemini.score(args()), /HTTP 429/);
+    mode = 'empty';
+    await assert.rejects(gemini.score(args()), /비어 있음/);
+  } finally { srv.close(); fs.rmSync(jpg, { force: true }); }
+});

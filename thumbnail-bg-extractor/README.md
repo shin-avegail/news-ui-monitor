@@ -29,11 +29,21 @@ npm install
 ```
 
 ### 4. AI 키 설정 (선택 — 없어도 화질 기준 6장은 나옵니다)
-1. https://console.x.ai 에서 API 키를 발급받습니다. (유료 서비스입니다)
+기본 AI는 **Google Gemini**입니다.
+1. https://aistudio.google.com/apikey 에서 API 키를 발급받습니다.
 2. `.env.example` 파일을 복사해서 이름을 `.env` 로 바꿉니다.
-3. `.env` 를 메모장으로 열어 `XAI_API_KEY=` 뒤에 키를 붙여넣고 저장합니다.
+3. `.env` 를 메모장으로 열어 `GEMINI_API_KEY=` 뒤에 키를 붙여넣고 저장합니다. (따옴표·공백 없이, **UTF-8**로 저장)
    - 키는 `.env` 에만 저장되며 코드·로그에는 남지 않습니다. `.env` 는 남에게 공유하지 마세요.
-   - 모델이 바뀌었다는 오류가 나면 `.env` 의 `XAI_MODEL=` 에 사용 가능한 모델명을 넣으세요. (기본값은 `config.json` 의 `grok-4.7`. 목록은 xAI 문서 https://docs.x.ai/developers/models 에서 확인)
+   - 모델 오류(`HTTP 404` 등)가 나면 `.env` 의 `GEMINI_MODEL=` 에 https://ai.google.dev/gemini-api/docs/models 에 있는 모델명을 넣으세요. (기본값은 `config.json` 의 `gemini-2.5-flash`)
+
+**⚠ 무료 사용 시 주의:** Google 약관상 무료(Unpaid) 이용분의 입력은 서비스 개선에 쓰이거나 사람이 검토할 수 있습니다. 이 도구는 **축소한 프레임과 제목**을 보내므로, 외부에 나가면 안 되는 영상은 무료 키로 쓰지 마세요. 무료 한도(분당·일일 요청 수)는 수시로 바뀌며, 초과하면 `HTTP 429` 안내가 뜨고 화질 기준 6장으로 대체됩니다.
+
+**회사 보안망에서 "SELF_SIGNED_CERT_IN_CHAIN" 오류가 나면** 서버를 아래처럼 실행하세요 (Node 22.15 이상):
+```
+node --use-system-ca server.js
+```
+
+**xAI Grok 으로 바꾸려면(유료):** `config.json` 의 `"provider"` 를 `"grok"` 으로 바꾸고 `.env` 에 `XAI_API_KEY` 를 넣습니다.
 
 ## 실행
 ```
@@ -66,6 +76,6 @@ npm test
 |---|---|
 | 화면 위에 "ffmpeg 없음" | 위 "ffmpeg 설치" 후 PowerShell을 다시 열고 `npm start` |
 | `npm` 인식 불가 | Node.js 설치 후 PowerShell 재시작 |
-| 노란 안내 "API 키가 없어…" | `.env` 에 키를 넣고 프로그램을 껐다 다시 켜기 |
-| 노란 안내 "AI 선별에 실패…" | 괄호 안 오류 확인 (키 오류/모델명/네트워크). 화질 기준 결과는 정상 사용 가능 |
+| 노란 안내 "API 키가 없어…" | `.env` 에 `GEMINI_API_KEY` 를 넣고 프로그램을 껐다 다시 켜기 |
+| 노란 안내 "AI 선별에 실패…" | 괄호 안 오류 확인 (키 오류/모델명/한도 초과 429/네트워크). 화질 기준 결과는 정상 사용 가능 |
 | 포트 사용 중 | `.env` 에 `PORT=3001` 추가 |
